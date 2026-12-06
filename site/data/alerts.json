@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T20:46+00:00",
+ "generated_at": "2026-12-06T02:42+00:00",
  "sources": [
   {
    "source": "US FDA enforcement reports",
@@ -54,12 +54,12 @@
   {
    "source": "GDACS disaster alerts",
    "ok": false,
-   "error": "not well-formed (invalid token): line 13, column 416"
+   "error": "not well-formed (invalid token): line 13, column 446"
   },
   {
    "source": "ReliefWeb disasters",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "error": "mismatched tag: line 21, column 2"
   },
   {
    "source": "DairyReporter",
@@ -94,7 +94,7 @@
   {
    "source": "Page watch: FoodReady recall tracker (FDA data)",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "source": "Page watch: supplement.ge food alert archive (RASFF, FSAI, FSA, FSANZ, CFIA, FSIS)",
@@ -109,7 +109,7 @@
   {
    "source": "Page watch: Food Factory Fairbanks articles",
    "ok": true,
-   "count": 0
+   "count": 5
   },
   {
    "source": "Page watch: Smart Food Safe blog",
@@ -208,8 +208,8 @@
   },
   {
    "source": "Page watch: USDA agricultural weather",
-   "ok": false,
-   "error": "The read operation timed out"
+   "ok": true,
+   "count": 0
   },
   {
    "source": "Page watch: FAO Locust Watch",
@@ -253,13 +253,13 @@
   },
   {
    "source": "Page watch: AESAN alerts (Spain)",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "The read operation timed out"
   },
   {
    "source": "Page watch: Ministero della Salute recalls (Italy)",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 404: Not Found"
   },
   {
    "source": "Page watch: BLV recalls (Switzerland)",
@@ -343,8 +343,8 @@
   },
   {
    "source": "Page watch: FDA Philippines advisories",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 3
   },
   {
    "source": "Page watch: SFDA (Saudi Arabia)",
@@ -433,403 +433,403 @@
   },
   {
    "source": "Google News gn-ukhsa",
-   "ok": true,
-   "count": 12
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-fss",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-phs",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-ie",
-   "ok": true,
-   "count": 16
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-cdc",
-   "ok": true,
-   "count": 26
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-fda-outbreak",
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-phac",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-ecdc",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Google News gn-fr",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-de",
-   "ok": true,
-   "count": 14
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-nl",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-es",
-   "ok": true,
-   "count": 31
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-ch",
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-nordic",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-br",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-mx",
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-sg",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-hk",
-   "ok": true,
-   "count": 7
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-in",
-   "ok": true,
-   "count": 26
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-nz",
-   "ok": true,
-   "count": 5
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-za",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-ng",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-sa",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-who",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-wto-sps",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-empres",
-   "ok": true,
-   "count": 8
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-healthmap",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-be",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-it",
-   "ok": true,
-   "count": 11
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-at",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-pl",
-   "ok": true,
-   "count": 17
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-fi",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-jp",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-kr",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-cn",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-th",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-my",
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-ph",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-ae",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-il",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-ke",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-paho",
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-mapa",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-senasica",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-senasa",
-   "ok": true,
-   "count": 6
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-cl",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-cfia",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-nafdac2",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-fsq-my",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News gn-gacc",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Trade press: Food Manufacture",
-   "ok": true,
-   "count": 38
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Trade press: Food Safety Magazine",
-   "ok": true,
-   "count": 31
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Trade press: New Food Magazine",
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Trade press: FoodNavigator",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Trade press: FoodNavigator-USA",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Trade press: Just Food",
-   "ok": true,
-   "count": 22
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Trade press: Food Quality & Safety",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Trade press: Food Engineering",
-   "ok": true,
-   "count": 13
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Trade press: Food Processing",
-   "ok": true,
-   "count": 11
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Trade press: Food Ingredients First",
-   "ok": true,
-   "count": 32
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Trade press: The Grocer",
-   "ok": true,
-   "count": 8
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Trade press: Agriland",
-   "ok": true,
-   "count": 23
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Trade press: Farmers Weekly",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Trade press: Irish Examiner (food & farming)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Trade press: Smart Food Safe (monthly roundups)",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Trade press: Global Meat News",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Competitor: Neogen",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Competitor: Kikkoman Biochemifa",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Competitor: Charm Sciences",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Competitor: bioMérieux",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Competitor: Bio-Rad",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Competitor: R-Biopharm",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Competitor: Romer Labs",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Competitor: Thermo Fisher (food safety)",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Competitor: Merck / MilliporeSigma (food)",
-   "ok": true,
-   "count": 5
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Competitor: LuminUltra",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Competitor: IDEXX",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Competitor: NEMIS Technologies",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Competitor: FreshCheck",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Method approvals",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "GDELT gdelt-safety",
@@ -853,6 +853,110 @@
   }
  ],
  "items": [
+  {
+   "id": "6de798d20ffb61b4",
+   "title": "Charring vegetables in a pan",
+   "summary": "",
+   "source": "Food Factory Fairbanks articles",
+   "signal": "trade_press",
+   "hazard": "Other",
+   "severity": "low",
+   "country": "Global",
+   "region": "Global",
+   "date": "2026-12-06",
+   "url": "https://foodfactoryfairbanks.com/articles/charring-vegetables-in-a-pan/"
+  },
+  {
+   "id": "c8b6e8ff035ff300",
+   "title": "Best rice cooker for jasmine rice",
+   "summary": "",
+   "source": "Food Factory Fairbanks articles",
+   "signal": "trade_press",
+   "hazard": "Other",
+   "severity": "low",
+   "country": "Global",
+   "region": "Global",
+   "date": "2026-12-06",
+   "url": "https://foodfactoryfairbanks.com/articles/best-rice-cooker-for-jasmine-rice/"
+  },
+  {
+   "id": "950c068d76a3d67b",
+   "title": "Buffet Salad Ideas for a Crowd",
+   "summary": "",
+   "source": "Food Factory Fairbanks articles",
+   "signal": "trade_press",
+   "hazard": "Other",
+   "severity": "low",
+   "country": "Global",
+   "region": "Global",
+   "date": "2026-12-06",
+   "url": "https://foodfactoryfairbanks.com/articles/buffet-salad-ideas-for-a-crowd/"
+  },
+  {
+   "id": "f386878cc69ddc02",
+   "title": "Making Thai sauce in a food processor",
+   "summary": "",
+   "source": "Food Factory Fairbanks articles",
+   "signal": "trade_press",
+   "hazard": "Other",
+   "severity": "low",
+   "country": "Global",
+   "region": "Global",
+   "date": "2026-12-06",
+   "url": "https://foodfactoryfairbanks.com/articles/making-thai-sauce-in-a-food-processor/"
+  },
+  {
+   "id": "9abc64cc751a9668",
+   "title": "Chicken Batch Cooking Freezer Meals",
+   "summary": "",
+   "source": "Food Factory Fairbanks articles",
+   "signal": "trade_press",
+   "hazard": "Other",
+   "severity": "low",
+   "country": "Global",
+   "region": "Global",
+   "date": "2026-12-06",
+   "url": "https://foodfactoryfairbanks.com/articles/chicken-batch-cooking-freezer-meals/"
+  },
+  {
+   "id": "cd53d5e1a28dfae5",
+   "title": "FDA Advisory No.2026-1732-A || Babala sa Publiko Tungkol sa Pagbili at Paggamit ng Hindi Rehistradong Gamot “Solo Natural Herbal Oil 15 mL”",
+   "summary": "",
+   "source": "FDA Philippines advisories",
+   "signal": "recall",
+   "hazard": "Other",
+   "severity": "low",
+   "country": "Philippines",
+   "region": "Asia-Pacific",
+   "date": "2026-12-06",
+   "url": "https://www.fda.gov.ph/fda-advisory-no-2026-1732-a-babala-sa-publiko-tungkol-sa-pagbili-at-paggamit-ng-hindi-rehistradong-gamot-solo-natural-herbal-oil-15-ml/"
+  },
+  {
+   "id": "c83ede3d98823e04",
+   "title": "FDA Advisory No.2026-1731-A || Babala sa Publiko Tungkol sa Pagbili at Paggamit ng Hindi Rehistradong Gamot “Terbinafine Cream I.P. ItchGuard™ Plus with Cooling Menthol 20 g”",
+   "summary": "",
+   "source": "FDA Philippines advisories",
+   "signal": "recall",
+   "hazard": "Other",
+   "severity": "low",
+   "country": "Philippines",
+   "region": "Asia-Pacific",
+   "date": "2026-12-06",
+   "url": "https://www.fda.gov.ph/fda-advisory-no-2026-1731-a-babala-sa-publiko-tungkol-sa-pagbili-at-paggamit-ng-hindi-rehistradong-gamot-terbinafine-cream-i-p-itchguard-plus-with-cooling-menthol-20-g/"
+  },
+  {
+   "id": "1d60ed595a1e99f3",
+   "title": "FDA Advisory No.2026-0163-B || Lifting the Advisory on the Registered Food Supplement GENERIQ S-Acetyl Glutathione + Oral Sunblock + Boosters Dietary Supplement under FDA Advisory No. 2026-0163 with Subject “Public Health Warning Against th",
+   "summary": "",
+   "source": "FDA Philippines advisories",
+   "signal": "recall",
+   "hazard": "Other",
+   "severity": "low",
+   "country": "Philippines",
+   "region": "Asia-Pacific",
+   "date": "2026-12-06",
+   "url": "https://www.fda.gov.ph/fda-advisory-no-2026-0163-b-lifting-the-advisory-on-the-registered-food-supplement-generiq-s-acetyl-glutathione-oral-sunblock-boosters-dietary-supplement-under-fda-advisory-no-2026-0163-with-s/"
+  },
   {
    "id": "b0a989d2931b61e0",
    "title": "Publisher’s Platform: Organic, Natural, Non-GMO, Free Range and Now “Not Ultra-Processed.” None of Those Words Means Safe From E. coli, Salmonella or Listeria.",
@@ -4594,7 +4698,7 @@
    "region": "Global",
    "date": "2026-12-02",
    "url": "https://supplement.ge/food-alerts/2026/fsa-prin-56-2026-asda-recalls-various-exceptional-by-asda-frozen-products-because-of-inadequate-c/",
-   "also_reported": 7
+   "also_reported": 8
   },
   {
    "id": "23b9056db8f52559",
@@ -6427,7 +6531,7 @@
    "region": "Europe",
    "date": "2026-12-01",
    "url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/sp.efsa.2026.EN-11344",
-   "also_reported": 8
+   "also_reported": 9
   },
   {
    "id": "43622641f4ed5d4f",
@@ -7983,7 +8087,7 @@
    "region": "Europe",
    "date": "2026-11-30",
    "url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/sp.efsa.2026.EN-11126",
-   "also_reported": 12
+   "also_reported": 13
   },
   {
    "id": "472f90f9d60de418",
@@ -9629,7 +9733,7 @@
    "region": "UK & Ireland",
    "date": "2026-11-29",
    "url": "https://www.gov.uk/animal-disease-cases-england/bird-flu-third-near-driffield-east-riding-of-yorkshire-east-riding-of-yorkshire-aiv2026-slash-40",
-   "also_reported": 12
+   "also_reported": 13
   },
   {
    "id": "4466faaa1881a0a7",
@@ -12579,7 +12683,7 @@
    "region": "Global",
    "date": "2026-11-26",
    "url": "https://supplement.ge/food-alerts/2026/fsa-prin-55-2026-co-op-recalls-co-op-king-prawns-in-a-chilli-coriander-marinade-because-of-inco/",
-   "also_reported": 23
+   "also_reported": 24
   },
   {
    "id": "d361eee61708fa27",
@@ -13326,7 +13430,7 @@
    "region": "Europe",
    "date": "2026-11-26",
    "url": "https://www.efsa.europa.eu/en/events/203rd-plenary-meeting-feedap-panel",
-   "also_reported": 181
+   "also_reported": 184
   },
   {
    "id": "77c87fb3be754cff",
@@ -16825,7 +16929,7 @@
    "region": "North America",
    "date": "2026-11-25",
    "url": "https://www.accessdata.fda.gov/scripts/ires/?Product=H-0216-2027",
-   "also_reported": 9
+   "also_reported": 10
   },
   {
    "id": "3aeef8ff9c413902",
@@ -21302,7 +21406,7 @@
    "region": "UK & Ireland",
    "date": "2026-11-21",
    "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-54-2026",
-   "also_reported": 29
+   "also_reported": 30
   },
   {
    "id": "598366eb32d9f318",
@@ -26558,7 +26662,7 @@
    "region": "North America",
    "date": "2026-11-18",
    "url": "https://www.accessdata.fda.gov/scripts/ires/?Product=H-0208-2027",
-   "also_reported": 50
+   "also_reported": 52
   },
   {
    "id": "5f00c5e3d6b1dfa9",
@@ -30201,7 +30305,7 @@
    "region": "UK & Ireland",
    "date": "2026-11-13",
    "url": "https://supplement.ge/food-alerts/2026/fsa-aa-53-2026-tesco-recalls-various-tesco-steak-and-guinness-pie-products-because-of-undeclare/",
-   "also_reported": 29
+   "also_reported": 30
   },
   {
    "id": "e64f602242477a1f",
@@ -32136,7 +32240,7 @@
    "region": "North America",
    "date": "2026-11-11",
    "url": "https://www.accessdata.fda.gov/scripts/ires/?Product=H-0192-2027",
-   "also_reported": 29
+   "also_reported": 30
   },
   {
    "id": "133611fd5d805873",
@@ -33817,7 +33921,7 @@
    "region": "North America",
    "date": "2026-11-04",
    "url": "https://www.accessdata.fda.gov/scripts/ires/?Product=H-0181-2027",
-   "also_reported": 58
+   "also_reported": 60
   },
   {
    "id": "6d8dfa62a10a66fa",
@@ -33987,7 +34091,7 @@
    "region": "UK & Ireland",
    "date": "2026-11-02",
    "url": "https://www.coeliac.org.uk/food-alerts/",
-   "also_reported": 58
+   "also_reported": 60
   },
   {
    "id": "633679eaad6b8fdd",
@@ -34145,7 +34249,7 @@
    "region": "North America",
    "date": "2026-10-28",
    "url": "https://www.accessdata.fda.gov/scripts/ires/?Product=H-0162-2027",
-   "also_reported": 267
+   "also_reported": 274
   },
   {
    "id": "e66f482991133c25",
@@ -34172,7 +34276,7 @@
    "region": "North America",
    "date": "2026-10-28",
    "url": "https://www.accessdata.fda.gov/scripts/ires/?Product=H-0120-2027",
-   "also_reported": 116
+   "also_reported": 120
   },
   {
    "id": "6029bbcf2cb507e4",
@@ -34186,7 +34290,7 @@
    "region": "North America",
    "date": "2026-10-28",
    "url": "https://www.accessdata.fda.gov/scripts/ires/?Product=H-0104-2027",
-   "also_reported": 111
+   "also_reported": 114
   },
   {
    "id": "8e9251af7d22824c",
@@ -34200,7 +34304,7 @@
    "region": "North America",
    "date": "2026-10-28",
    "url": "https://www.accessdata.fda.gov/scripts/ires/?Product=H-0159-2027",
-   "also_reported": 33
+   "also_reported": 34
   },
   {
    "id": "efb995b0f08c7849",
@@ -34241,7 +34345,7 @@
    "region": "North America",
    "date": "2026-10-28",
    "url": "https://www.accessdata.fda.gov/scripts/ires/?Product=H-0129-2027",
-   "also_reported": 33
+   "also_reported": 34
   },
   {
    "id": "6dabce693ff0861c",
@@ -34255,7 +34359,7 @@
    "region": "North America",
    "date": "2026-10-28",
    "url": "https://www.accessdata.fda.gov/scripts/ires/?Product=H-0149-2027",
-   "also_reported": 222
+   "also_reported": 228
   },
   {
    "id": "53483a45849208d3",
@@ -34374,7 +34478,7 @@
    "region": "North America",
    "date": "2026-10-28",
    "url": "https://www.accessdata.fda.gov/scripts/ires/?Product=H-0152-2027",
-   "also_reported": 29
+   "also_reported": 30
   },
   {
    "id": "3677780527ae1265",
@@ -34598,7 +34702,7 @@
    "region": "UK & Ireland",
    "date": "2026-10-26",
    "url": "https://www.coeliac.org.uk/food-alerts/",
-   "also_reported": 29
+   "also_reported": 30
   },
   {
    "id": "085f335815041f1b",
@@ -34885,7 +34989,7 @@
    "region": "UK & Ireland",
    "date": "2026-10-14",
    "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-45-2026-update-1",
-   "also_reported": 29
+   "also_reported": 30
   },
   {
    "id": "27d7d1ef86dcdbdc",
@@ -35159,7 +35263,7 @@
    "region": "UK & Ireland",
    "date": "2026-09-25",
    "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-47-2026-update-1",
-   "also_reported": 29
+   "also_reported": 30
   },
   {
    "id": "03f7c8f116edf7e4",
@@ -35683,7 +35787,7 @@
    "region": "UK & Ireland",
    "date": "2026-07-18",
    "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-38-2026-update-1",
-   "also_reported": 29
+   "also_reported": 30
   },
   {
    "id": "053d3cbf6907ad9e",
@@ -35906,7 +36010,7 @@
    "region": "UK & Ireland",
    "date": "2026-06-24",
    "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-28-2026-update-1",
-   "also_reported": 29
+   "also_reported": 30
   },
   {
    "id": "487ac6567f84e318",
