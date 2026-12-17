@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T18:11+00:00",
+ "generated_at": "2026-12-17T00:23+00:00",
  "sources": [
   {
    "source": "US FDA enforcement reports",
@@ -54,7 +54,7 @@
   {
    "source": "GDACS disaster alerts",
    "ok": false,
-   "error": "not well-formed (invalid token): line 14, column 87"
+   "error": "not well-formed (invalid token): line 13, column 432"
   },
   {
    "source": "ReliefWeb disasters",
@@ -84,7 +84,7 @@
   {
    "source": "Page watch: FSA on GOV.UK (organisation page)",
    "ok": true,
-   "count": 2
+   "count": 0
   },
   {
    "source": "Page watch: FDA recalls page",
@@ -99,7 +99,7 @@
   {
    "source": "Page watch: supplement.ge food alert archive (RASFF, FSAI, FSA, FSANZ, CFIA, FSIS)",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "source": "Page watch: Food Compliance International insights",
@@ -179,7 +179,7 @@
   {
    "source": "Page watch: Met Office blog (weather & food)",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "source": "Page watch: JRC MARS crop monitoring (EU)",
@@ -284,7 +284,7 @@
   {
    "source": "Page watch: Livsmedelsverket recalls (Sweden)",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "source": "Page watch: Mattilsynet recalls (Norway)",
@@ -399,17 +399,17 @@
   {
    "source": "Page watch: ACHIPIA (Chile)",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "source": "Page watch: FSAI food & allergen alerts (Ireland)",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "source": "Page watch: FSAI allergen alerts (Ireland)",
    "ok": true,
-   "count": 2
+   "count": 0
   },
   {
    "source": "Page watch: FSANZ recall alerts (Australia)",
@@ -433,8 +433,8 @@
   },
   {
    "source": "Google News gn-ukhsa",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 4
   },
   {
    "source": "Google News gn-fss",
@@ -449,12 +449,12 @@
   {
    "source": "Google News gn-ie",
    "ok": true,
-   "count": 21
+   "count": 27
   },
   {
    "source": "Google News gn-cdc",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 30
   },
   {
    "source": "Google News gn-fda-outbreak",
@@ -473,13 +473,13 @@
   },
   {
    "source": "Google News gn-fr",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 20
   },
   {
    "source": "Google News gn-de",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 7
   },
   {
    "source": "Google News gn-nl",
@@ -489,7 +489,7 @@
   {
    "source": "Google News gn-es",
    "ok": true,
-   "count": 7
+   "count": 13
   },
   {
    "source": "Google News gn-ch",
@@ -518,8 +518,8 @@
   },
   {
    "source": "Google News gn-hk",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 7
   },
   {
    "source": "Google News gn-in",
@@ -529,7 +529,7 @@
   {
    "source": "Google News gn-nz",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "source": "Google News gn-za",
@@ -543,8 +543,8 @@
   },
   {
    "source": "Google News gn-sa",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Google News gn-who",
@@ -558,8 +558,8 @@
   },
   {
    "source": "Google News gn-empres",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 9
   },
   {
    "source": "Google News gn-healthmap",
@@ -584,7 +584,7 @@
   {
    "source": "Google News gn-pl",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "source": "Google News gn-fi",
@@ -594,7 +594,7 @@
   {
    "source": "Google News gn-jp",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "source": "Google News gn-kr",
@@ -604,12 +604,12 @@
   {
    "source": "Google News gn-cn",
    "ok": true,
-   "count": 3
+   "count": 1
   },
   {
    "source": "Google News gn-th",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "source": "Google News gn-my",
@@ -653,8 +653,8 @@
   },
   {
    "source": "Google News gn-senasa",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "source": "Google News gn-cl",
@@ -678,8 +678,8 @@
   },
   {
    "source": "Google News gn-gacc",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "source": "Trade press: Food Manufacture",
@@ -688,8 +688,8 @@
   },
   {
    "source": "Trade press: Food Safety Magazine",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "source": "Trade press: New Food Magazine",
@@ -719,7 +719,7 @@
   {
    "source": "Trade press: Food Engineering",
    "ok": true,
-   "count": 18
+   "count": 20
   },
   {
    "source": "Trade press: Food Processing",
@@ -734,7 +734,7 @@
   {
    "source": "Trade press: The Grocer",
    "ok": true,
-   "count": 36
+   "count": 35
   },
   {
    "source": "Trade press: Agriland",
@@ -804,7 +804,7 @@
   {
    "source": "Competitor: Merck / MilliporeSigma (food)",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "source": "Competitor: LuminUltra",
@@ -838,13 +838,13 @@
   },
   {
    "source": "GDELT gdelt-policy",
-   "ok": true,
-   "count": 28
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "GDELT gdelt-animal",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Open-Meteo weather",
@@ -853,6 +853,45 @@
   }
  ],
  "items": [
+  {
+   "id": "12533f28399079d1",
+   "title": "Functional food innovation: From gut and mental health to metabolic nutrition",
+   "summary": "Functional food innovation is seeing more focus on delivering targeted health benefits through daily eating and drinking occasions, with food firms exploring protein and fibre fortification, and ingredients supporting gut health, mental wellbeing and healthy ageing.",
+   "source": "FoodNavigator-Asia",
+   "signal": "trade_press",
+   "hazard": "Other",
+   "severity": "low",
+   "country": "Global",
+   "region": "Global",
+   "date": "2026-12-17",
+   "url": "https://www.foodnavigator.com/Article/2026/12/17/functional-food-innovation-from-gut-and-mental-health-to-metabolic-nutrition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+  },
+  {
+   "id": "7b9065f74e3df450",
+   "title": "PDF Serious Old Peculier 5.6% beer 2026-12-16 Theakston recalls Old Peculier 5.6% beer because of undeclared wheat Notified by United Kingdom · Origin United Kingdom",
+   "summary": "",
+   "source": "supplement.ge food alert archive (RASFF, FSAI, FSA, FSANZ, CFIA, FSIS)",
+   "signal": "recall",
+   "hazard": "Allergen",
+   "severity": "medium",
+   "country": "Global",
+   "region": "Global",
+   "date": "2026-12-17",
+   "url": "https://supplement.ge/food-alerts/2026/fsa-aa-60-2026-theakston-recalls-old-peculier-5-6-beer-because-of-undeclared-wheat/"
+  },
+  {
+   "id": "c951ccace3765aca",
+   "title": "RIFY och NK Ost vitost &#xE5;terkallas - risk f&#xF6;r salmonella",
+   "summary": "",
+   "source": "Livsmedelsverket recalls (Sweden)",
+   "signal": "recall",
+   "hazard": "Salmonella",
+   "severity": "high",
+   "country": "Sweden",
+   "region": "Europe",
+   "date": "2026-12-17",
+   "url": "https://www.livsmedelsverket.se/om-oss/press/aterkallanden/rify-och-nk-ost-vitostar-aterkallas---risk-for-salmonella/"
+  },
   {
    "id": "7b7c75c1f9c31e87",
    "title": "Publisher's Platform: Are they the same outbreak? Somebody knows the serotype, but FDA, CDC and Massachusetts have not said",
@@ -1410,7 +1449,8 @@
    "country": "Spain",
    "region": "Europe",
    "date": "2026-12-16",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVHZiS1hiSjlldHZEalByaHQ5YVY5TlNEM3dGbFFveXhjTDA3YTJ6eFdtUW95NzZOV3QtOFY0OVhXQzN6VkRiejBSTldvNC1KcE9Tc0d5d2Q1dkVDUUVuV0xkVlZIWVZCOGM2a0tqdHY0ZnJzQ0tZYXIyZEtZdHpUbEJNQXdlSWxFYVVBTm55RzNQX2Fsd1FRZ0dqY05Wbno2?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVHZiS1hiSjlldHZEalByaHQ5YVY5TlNEM3dGbFFveXhjTDA3YTJ6eFdtUW95NzZOV3QtOFY0OVhXQzN6VkRiejBSTldvNC1KcE9Tc0d5d2Q1dkVDUUVuV0xkVlZIWVZCOGM2a0tqdHY0ZnJzQ0tZYXIyZEtZdHpUbEJNQXdlSWxFYVVBTm55RzNQX2Fsd1FRZ0dqY05Wbno2?oc=5",
+   "also_reported": 2
   },
   {
    "id": "22c5190ea770d519",
@@ -1567,7 +1607,7 @@
    "region": "Global",
    "date": "2026-12-16",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTWw4SWdYUkk3NHJXZWhGTU1NYmNNOHFFYm84amtYaUxucV9Fb3BDV3VMTnNZY1dEeUp2cXZtVWZiZXVVUm5XQ3p3TjVPTjAtMERRbldiMWFlRGFvTXJtYXhCcldkRDQ3T1BZMXBybmgzVTFac1ZjNGFlRVk1dnhyeFRBUGRMa0tKOHZURlVQdmVpX0tjWklZM0JYWERtOEV6cHdIRENkeENJbWs0WTM1MmhuYjNfUQ?oc=5",
-   "also_reported": 1
+   "also_reported": 2
   },
   {
    "id": "0b57451576e2541b",
@@ -1724,7 +1764,7 @@
    "region": "Global",
    "date": "2026-12-16",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOODUwM1ZmWUxzZE1SX2VRUGdsVHZFNk9XVnRjQnNOVE1faDJFdzNpbVphM2FWeVZqeFFfc1JUOXNHanMzamJCcWkxQWowXzljLXJ0eWVCZFpoY19ScmJtSElSdEoxRWtrVmhUM0VQWGNIUVhDeWFlQ3VPV1pBMFhSZUJpQXVfYWN1cksydkp2RGx3NXFh?oc=5",
-   "also_reported": 1
+   "also_reported": 2
   },
   {
    "id": "7e92c53404de8e55",
@@ -1936,6 +1976,318 @@
    "region": "North America",
    "date": "2026-12-16",
    "url": "https://www.spokesman.com/stories/2026/dec/15/underlying-us-producer-prices-rise-as-energy-shock/"
+  },
+  {
+   "id": "3df79bee8ec63a38",
+   "title": "Theakston recalls Old Peculier 5.6% beer because of undeclared wheat",
+   "summary": "Theakston recalls Old Peculier 5.6% beer",
+   "source": "UK Food Standards Agency alerts",
+   "signal": "allergen",
+   "hazard": "Allergen",
+   "severity": "medium",
+   "country": "United Kingdom",
+   "region": "UK & Ireland",
+   "date": "2026-12-16",
+   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-60-2026"
+  },
+  {
+   "id": "5b133134dfa6400b",
+   "title": "Aluminum fragments in loaves of bread triggers a recall in 12 states",
+   "summary": "",
+   "source": "News · Huron Daily Tribune",
+   "signal": "outbreak",
+   "hazard": "Other",
+   "severity": "low",
+   "country": "Ireland",
+   "region": "UK & Ireland",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc1ZOOXp4R2lGM25Ea0lqaTFEZ1ZPOUx4ZVp2c2lLT25EOVFmWHpxT2xwSER2TGw1OGM2S1Fzd2dqMjR6RUJXSWd0VGZzRWs4RUowWkgtUXAwRFpxYUpxRTlsTEdYT2RCamEtN0RtcWtFRzI5SzRNd1ItcC1IWFBPZURSTEpCNjExUE4yZFJwalFrQVFxY1pMNkRsbWk3QnRCSlp4S0RqQnpmS0ZZU0E?oc=5"
+  },
+  {
+   "id": "1fcbcf54c088ed17",
+   "title": "Need for biosecurity stressed in wake of Avian flu outbreak - Kilkenny farming",
+   "summary": "",
+   "source": "News · Ireland Live News",
+   "signal": "outbreak",
+   "hazard": "Animal disease",
+   "severity": "medium",
+   "country": "Ireland",
+   "region": "UK & Ireland",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdDZ2RWlhcmZ3VE1Ub1BpdGdUc21hUlIzcTVQV3lFbER5emdod2NEQkRnaWFSNWxMZUMwMUpybEFISjhtYlNTaV9DMmRHYVhFRFFjMGJ1ZGpYVHlCRVlGYXV6anRRTnoyQ1hncWUwVlQ3b2ItQU5hUm91Z0p3Z3c2TFlnT2d3TTBTS05CZnVEV3ZTQWJiYld2X2xHN0x3UVhzaUxEaXN5VDhzYVBMWTlzaTlBV0t6d08yMFBzRUlPdzB6SEJqSzVrOHdwUEFxME1GeVhN?oc=5"
+  },
+  {
+   "id": "b8a02ffae937348d",
+   "title": "FDA Says CDC Declares Salmonella Outbreak Investigation Related To Little Wicomico Oyster Co Over As Of Dec 16",
+   "summary": "",
+   "source": "News · TradingView",
+   "signal": "outbreak",
+   "hazard": "Salmonella",
+   "severity": "high",
+   "country": "United States",
+   "region": "North America",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPdHlOeXdQSm9melczT25yTzE5MW5wTlBqZy10aUNqZnU3Q19mUWo3Y19wLUtvVmR5aGdUYTg4UjlFb1lfNEZ5OXBKXzNXY0dOWlZldVZWVkF6QXFlaTR0bTVpYWR5b01uUDdfZ21Jd25YRjIwekxEc0ltWmxuQTAtdGRTeGkzdkFacE5INkVGTTBBT3BOZmxKam4waUdwOF9HVjI1cEM4VEFqN0VmVU1ITXRURTZmd2J1VC01S2lRRWJHU2dROHJBNTJJa003eEJNUVpYMG5iWlRNblVaWU1tYkhTdzA3ZVNNQ1Z4MllPYkpuSmZwcW43NlZ4a1JFWm9FY2dfekVyb3ZIcnBn?oc=5"
+  },
+  {
+   "id": "3f886860d967b492",
+   "title": "How safe are freshly washed fruits and vegetables? Less than you might think",
+   "summary": "",
+   "source": "News · CIDRAP",
+   "signal": "outbreak",
+   "hazard": "Other",
+   "severity": "low",
+   "country": "United States",
+   "region": "North America",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTE53bmRlQjNCOUdRWi1EbFZiZ29GV2J1WVFJckhfTVdkM2RnMEM5ZC14eDgtSE5jeGk5VmdQcmkwbW1udFBTZnBOM1o5VTRRVHN4ZndnVS1fRUZ5c0M0MUhZRDdrRjZpZUxiY2hoekg1YXF2Vi1LR25wSk1FSUpiNkhPdy0ybVhpb21mb3QxdzFUX2dwUnBxNVdmS2lObmFqWGdsZTdoNW96R1dKMmxBQ1FvODdMdw?oc=5"
+  },
+  {
+   "id": "bd88eca4c02cf45d",
+   "title": "Pioneer Frozen Foods' recall follows five big listeria recalls",
+   "summary": "",
+   "source": "News · qz.com",
+   "signal": "outbreak",
+   "hazard": "Listeria",
+   "severity": "high",
+   "country": "United States",
+   "region": "North America",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMnhYR2Y2VXhOQjQ4a3RjYVNxQ3pXOVVrTDNyM0tSZWtEaVd0QVFydWdjYWEzOElJQndpeXVtT3ZPQ2xmQWRqMGdjSDJJTHpNMnZ2Vjg2akFVcThXVUVFUlJRQ1FodHpHTmRnX01pdXg2eGlCTzBfYzZUMWl3Q1ZGNVJGdWxndHZxUlAyT2dR?oc=5"
+  },
+  {
+   "id": "ef203eb3c5c91124",
+   "title": "Alerta alimentaria de la AESAN por semillas tóxicas en patés de varias marcas vendidos en Madrid y Euskadi",
+   "summary": "",
+   "source": "News · Merca2.es",
+   "signal": "recall",
+   "hazard": "Other",
+   "severity": "low",
+   "country": "Spain",
+   "region": "Europe",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcDhCNml5YWlfdWdYR0hzbmtJZnlBaF9vOWp0eElNcFBQT0lfWUEybnFWelc2T19iSi1IUDN4cEZocWhJTG9tS1hySUtpVzlUMXZWcmFDdWxjY2ZQVEU1OXFCdXAxQ3F5OWlDY00yRnlkcmt6X2FVRVBVOWIzNTB3aWplRQ?oc=5"
+  },
+  {
+   "id": "152a4a06d70cc458",
+   "title": "Alerta alimentaria: estos foies están contaminados con una semilla tóxica",
+   "summary": "",
+   "source": "News · Consumidor Global",
+   "signal": "recall",
+   "hazard": "Other",
+   "severity": "low",
+   "country": "Spain",
+   "region": "Europe",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQnR2VHk1bFJoZU1ZcU9PRG1lU3ZZdURKa21FeUpNaDZobWhhRmJwNmw5OFBvXzhRVGlRTVpSQW9KUXNmNjQtTlA1YlMxemdhRFA4T1J6eldaWU1xSXJ4UXZmTTM1YjhjdnpMUXFieU5iek95UVRzNjdzVUtER0tHZGFOeUtJQnRiV3JXc216cHpfcEVhUFBNbWhQdldVYXRFLVRFaFRqRTZzU0JVYXhR0gG0AUFVX3lxTE5jSmlHS3pJT05CQVZ3YVp0WVZWN2prV2JobnQtUGQ0d19rRW5pRy15NGdGMUNtSGhCdkIwSE4yeGVGMDJTcERmUS1EUUtrb0Y3Y3hXVnFxSkxvd0pZV3Jqak95aEhCTG1qbS10cTVlYTVXYWtfbUczWm5ZZXRDTmRNU2Y0NjVHaUdmdkt1UFNNNHJadFdjaGFiQjY0OGlhQUpvOXBXUWhmQm81SUNncjd1dDR2Vw?oc=5"
+  },
+  {
+   "id": "2e3d59ec2a15aa19",
+   "title": "Alerta alimentaria por semillas tóxicas en patés vendidos en Castellón: ordenan retirar cuatro conocidas marcas",
+   "summary": "",
+   "source": "News · El Periódico Mediterráneo",
+   "signal": "recall",
+   "hazard": "Other",
+   "severity": "low",
+   "country": "Spain",
+   "region": "Europe",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZlY3RGw0U3VjbHJGck50Y3FBVnUzZ3FPLXBkdFJOMjJpNjB1YWs1UnN5NGV1N0tZTGhrdS1Sazg2R01wZTZmbWNZN29URWwtWV9KNVpCNkNPVWk5aXVaSTZTQklxS3NVWWxlajJnT2F2OFFzMk1ZNzhDMktHdzhYc1Z2RS1veHJwanM4dDNZOEJjLXJZWFNxRG9hMVdDamJITkFfanRvSTFUTU1oNGViQjktdjZncjJqemlzM0FrNHMxNEZw0gHKAUFVX3lxTE9vTzFJeUtxdFdUZ0ZyckJyc1lWYXJmbk82el9OWHBpU1ZjQXhrNFNCUDhnWTlwNk0wRVNHcHlCeE9zWWd4YWJMdVV3N0NVLVBXZE1TM2puY2lWM0tzU1RRTWhmelhzOEVicHVHMnR1eXJoZE1uYVJrS05QMVlrUXNJNTczWjhMVmNnQWV1QXMxVG5xbHlqaTFFM1c4eXpnZ29Cc1BaWGJzdUpIcjdzdEFFM0h4b3BabDM2N2c0R2kxdUlSLUZfd1JvMUE?oc=5"
+  },
+  {
+   "id": "4ed1d43e805e9094",
+   "title": "¿Tienes alguno de estos patés en casa? La alerta alimentaria de la AESAN afecta en Castellón",
+   "summary": "",
+   "source": "News · Castellón Diario",
+   "signal": "recall",
+   "hazard": "Other",
+   "severity": "low",
+   "country": "Spain",
+   "region": "Europe",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSVV2dVlOSTVuVzRpOW5Gbld2bWk3cS1pYXd2b2RFNnhJWWo5Mllsbk9Tc1Z5aUdmMHlfcEVhT0ZSUjZuZEhQczU0aVMwVWZDeGlwZ1I5aEhxYUI4OU1oUEFTQ0xsaGZXUTI3SXg5a0xHcWZ5YUFXb1ZZSzFaSGNVOU1jSUJ1bjltTXlBck84TklEQ3VjZ1pRZ2FhM3pWdjFMMTF4Wnd5TWZidnRHTzJJTDR5X1RsNkJRS1I4?oc=5"
+  },
+  {
+   "id": "668302ea7860c818",
+   "title": "Frozen coral clams recalled after containing inorganic arsenic, Hong Kong food watchdog says",
+   "summary": "",
+   "source": "News · China Labour Bulletin",
+   "signal": "recall",
+   "hazard": "Other",
+   "severity": "low",
+   "country": "Hong Kong",
+   "region": "Asia-Pacific",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSU43eGh4UmhwaUlYeFVRaFdFdUVQVjNtaXE0X3dUS2xPS3Zadm5IRFROc0lpdURFamcxVjNyNTBNQnhhQkpnNXdGcjByaXV0dkNmUmp1SExBckxsMElkOWI3bDBjMFZSTUFmZnZJQ21QZk5ieE9scV92b015QVVpTVVDbmpfOEh5VTRsX2F6MFBQOUVIaHdhNHBMbVd1Q2R3?oc=5"
+  },
+  {
+   "id": "d1af22a1997b65d5",
+   "title": "Japan, EU mutually recognize avian flu controls for future poultry trade",
+   "summary": "",
+   "source": "News · WATTPoultry.com",
+   "signal": "animal_health",
+   "hazard": "Animal disease",
+   "severity": "medium",
+   "country": "Global",
+   "region": "Global",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQSWMtYWV0TG5QaXJxTl9LUHpKYjNBa0FnOWxuWjFNU2hITndWM29KRWNtVVB1U3FCaFlRWjR5STlSX2wtTjhqTHhOOE1JSGUxMTZETlpjSV81aVVSLVk1b1lqRnVCamY4MHJUU1M0eVFqdnpQQkhDbmR1LXJRdDJUdzh6c1JqMU5LUmFSb0x0N2NHTkxKSmtsdHVBTGlQeWIxN2tXYXA1U2RST1d4NFEzLUc0SEM5RjllOHEzQjdpYVI1TzJRcEJScHlyMGJOYmMtdzFuSmJZbUo5VDdDTW5fU2xYR2xObGVhbDh5eThCTkwwdw?oc=5"
+  },
+  {
+   "id": "741554fa870c367e",
+   "title": "Congressional Research Analysis Raises Questions About FDA's Legal Authority to Mandate GRAS Notifications",
+   "summary": "",
+   "source": "Food Safety Magazine",
+   "signal": "trade_press",
+   "hazard": "Other",
+   "severity": "low",
+   "country": "United States",
+   "region": "North America",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUWlsekpIUjhpNnMzRUNfdk9hd0w4emdKZElBdmRCcVFmdW9TTVZrWWEtM21qNGZ4RDFjVGpRVHp6UDYxbzNSLUhYdGkzYnotTFJ6UzVrOEpuRmRDWHlOTEtfY2ZUT2JiNGlKV2wxN3JaOVZldzQzbm5MZlhHcTNsMW5sM0xDbkZsVjlEX2tlS1pRZHE4dHNLWC12a2N4Z2s0ZWNlOEpqWHQzQWFFRndfdTV1ZjRKYk1ldzZtT0h0bFR1MVRFYUp6dXgzbW56Zzk2UGhfQ2MwX2l1LUFEcFpON09n?oc=5"
+  },
+  {
+   "id": "2fd86ea6f3dc62e6",
+   "title": "Beyond Compliance: Building Better Listeria Control Programs for RTE and Refrigerated Foods",
+   "summary": "",
+   "source": "Food Safety Magazine",
+   "signal": "trade_press",
+   "hazard": "Listeria",
+   "severity": "high",
+   "country": "Global",
+   "region": "Global",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMFBHM1BzZXp6M0VxWThld1JkSW5hWjZfVmJWQ3E0b1N5bzRndXhNYTRGempZaWdKWTJVNjJYOEZtdl9zV0wybU1ZZG5MNDhEU0pUTmc5VzNsdGJfTGZQOTY5cllfOWRZQ2lLQkZqRDJmS3ZLaEItdGpLVUIxd1Q0LUc1R0dkMmNpQlgwMUZsejBRcXRyZ194YS10VEdHOEdYZW12aUpBbWlMWkxpUEtFVEI1SDNBZFR0UnFQYTdqRU1qLTJQVXJzbEd1MA?oc=5"
+  },
+  {
+   "id": "c9a6e68ef1293784",
+   "title": "Food Safety Market Predictions for 2027—Trends to Watch",
+   "summary": "",
+   "source": "Food Safety Magazine",
+   "signal": "trade_press",
+   "hazard": "Other",
+   "severity": "low",
+   "country": "Global",
+   "region": "Global",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUEhacnpDdXZjTHZSdnlRdVRkbnRMRkF3dFhaTFVTekFqT2FERVlGYWFGVGdhOWxXX0lGdnhDYWpDbjdESkNOSklPRzB1V1ZaR09tZENmVGplY1Ytcnh3ZDhsY1YybG5NcnVJTWZyLXNwQkJKWGowYXhzNzdRd1k0Rmp1dE1DWGVKZ3dXRlYtOER2S203UjlrZUNlSWRfdw?oc=5"
+  },
+  {
+   "id": "49036c3a901003e9",
+   "title": "Harvard Study: Overall Diet Quality More Important Than Ultra-Processing for Health Outcomes",
+   "summary": "",
+   "source": "Food Safety Magazine",
+   "signal": "trade_press",
+   "hazard": "Other",
+   "severity": "low",
+   "country": "Global",
+   "region": "Global",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZHo5QzFhTTk2ZkpUWDZuZlFXOEF2bkJucVo5U2tXNG9sVUszTEZVZnJmUHFEbDRBTFVTaWdQSFVkdXUyRDZtamNfX2ZxT3ZDVEEwb3YtUzdMZ1g0MzJnR1hRUmJ4OEk1RWVGVFpia3VieTlIZXZuek5tU0JzeGxHOGN6czh2TUtsd1F4cXd2VzNuR3d4aC1paGJpQXdPUDU2dHdjTDhyMDlUNm1NX09qX0s3bVk1M0FnX1V5U0FUTS1UX3R0cEsxNjBYdlVmSkE?oc=5"
+  },
+  {
+   "id": "861599bb2d9b7a7d",
+   "title": "FDA Updates Retail Food Safety Inspection Standardization Procedures to Align With 2026 Food Code",
+   "summary": "",
+   "source": "Food Safety Magazine",
+   "signal": "trade_press",
+   "hazard": "Regulation / guidance",
+   "severity": "low",
+   "country": "United States",
+   "region": "North America",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUUY0NFN1eDIwMWV4dTZDMEJhS1ZkWkdLMmN0Xy1tSG9OTDJDWEpTUV95V19jaUk2VkVpa2l0TXllcUhfbnpvVWJad0lKZ3RtbEp2UnBTUmtuanJMZlhHSDlEdEIwN3gyUEoxQ3N3eDVNdmRZY2thMjhNZ1hlLTVndF9nZmxzazdfZ2htVldIaGZjdm1GQU1SSDV5MTQ0U3dyeFcyMjZSRnhRejM4dVlBUVRfbXgyLUhjVnVVaTJMdE11RFJkTXVnMkdxcFFZRHVkeDc5VUFGcw?oc=5"
+  },
+  {
+   "id": "bc5b6e6187b7d418",
+   "title": "The food security zoo: 10 dangerous animals to watch out for in 2027",
+   "summary": "",
+   "source": "New Food Magazine",
+   "signal": "trade_press",
+   "hazard": "Other",
+   "severity": "low",
+   "country": "Global",
+   "region": "Global",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNV9HNFJZTjAzRFphNkdVdXVYaGJkUmNtbnU5UXRsS1QzSTV6SkN6b3dxOGlMZk9sallHTDRmUGNkNy1MNnlfTmloakJHRUJaUW9tdzdoVzVvTFM5OHJnVTdMUXJhVkw2a1pRa0ZRUlZoeVNtUzBrYk9CRzhXcWh2Snp0bGNXWDh4Y1hxTVlqNWtWTXh6T2tQYmdNZ0s4RmsweHdJY2dtLTNGekkwVnJabi1rNzJEZw?oc=5"
+  },
+  {
+   "id": "c5743867c952e1bc",
+   "title": "TetraPak Introduces Laboratory-Scale Bioreactor",
+   "summary": "",
+   "source": "Food Engineering",
+   "signal": "trade_press",
+   "hazard": "Other",
+   "severity": "low",
+   "country": "Global",
+   "region": "Global",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMjNjekY5Q1BDTXdOQnNIM1JKajVQU0Y3SlMxYUxOLTdSUk9iSTZsTzBqTnBRQW9BaEdXT1JyYlMyVmpXX1cwUnpaV3lpT3A0blQ0XzJJblVrenFidXZXalhaMFBkMjFfUGh4WFNvQzFHbVpoamk1Vm5IVy1wNUNyZ0k4QVJfaXo1S3lsbWFLRzVJZFFUdlRnX2VPUHRTWjA?oc=5"
+  },
+  {
+   "id": "924f219356f8d915",
+   "title": "Applied Manufacturing Technologies Debuts Maverick Mobile Cobot Palletizer",
+   "summary": "",
+   "source": "Food Engineering",
+   "signal": "trade_press",
+   "hazard": "Other",
+   "severity": "low",
+   "country": "Global",
+   "region": "Global",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVTBNcU0zeksya09mcTdXLUs1eUV1U2Z3TDV6c0FfS2FXb191bUJBckd2VVZ3SGNFWTR0QnIxRXB0b3ppSEF6ZVd5T012NzFLRHVKQnY3MnlPRnlYanhGdUxLdm5PNmVVY05kTWQ5Zmo2UWN4WGFZeXp0Mlh4eXNUYktEeUc1RUV3UWlLcEFUYTRFMXRnQ0FzUmtsU1JneGZxajY5QVRETHZTWVhNS1RTVlZiSzh2blpISnlKUE5qSTJXdkE?oc=5"
+  },
+  {
+   "id": "08c9047558e56a9c",
+   "title": "Tyson Foods Names Chief Brand Officer, Chief Creative and Commercial AI Officer",
+   "summary": "",
+   "source": "Food Engineering",
+   "signal": "trade_press",
+   "hazard": "Other",
+   "severity": "low",
+   "country": "Global",
+   "region": "Global",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbHptbzViMFQ3SGZuM0pVYnk5LUhzMHEzSWxRX2c1NUR4Tms4eDkxcmEyMThZMmNtQXRpTjZFbjk5eVRaZ0EyLXg4U19oeTlGYlluWGhIVk5KeW53cGRwMmZtNzlMdUpTZFBnZzFTNG5hNkpLSTN2UXRZSlpJaWxncmZLQmhhWjRyWEgzeWI3d2E3eU5aY3ozcjJyYWtYb1F6NU5Dc2hWalV1NU0yYW1Ub1FjQ3FnLUpXUzhTS2t1M24wVVNRQVRtUQ?oc=5"
+  },
+  {
+   "id": "79bf1251eace9bf0",
+   "title": "Britain’s Fittest Farmer 2027 competition - Terms & Conditions",
+   "summary": "",
+   "source": "Farmers Weekly",
+   "signal": "trade_press",
+   "hazard": "Other",
+   "severity": "low",
+   "country": "Global",
+   "region": "Global",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbXd5OFd0VnZhWU5tVURtYUZvTzdIbFJGdmVtX0ZpSTdiUDR5T2tGdDZRY0pmUE13cktUcWdkZWppUHdlQi1LcFFCeWVpT3VKNTk0R3p5RUltWEc3UHFQY0NlMmI0blNDTldqY3N0bEY3MllMUU5LMEFaRHpJWVFmMFZBM2ZRQQ?oc=5"
+  },
+  {
+   "id": "94ced6ea8a3768c9",
+   "title": "Q&A: What is Ireland's share of EU fishing quotas and why was it blocked from rising?",
+   "summary": "",
+   "source": "Irish Examiner (food & farming)",
+   "signal": "trade_press",
+   "hazard": "Other",
+   "severity": "low",
+   "country": "Ireland",
+   "region": "UK & Ireland",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Gc094anphRF96ZGVmdDFUQWpSVzYtTjA1b3BhWVBaM1ZtMmlnQV9JQmlMMHZERmlVQVppcW4xLWEwLTNVampINkphR01VSEpRa1luQ3RnZGJ0TGMzZUZ6UzhfcDJ6cXJ5dTZJRXk1Wk85eHF0SXBuSDVidVg?oc=5"
+  },
+  {
+   "id": "ba90e9a7ac2cccb0",
+   "title": "Enhancing Food Safety and Infection Control in Mass Foodservice Operations",
+   "summary": "",
+   "source": "Smart Food Safe (monthly roundups)",
+   "signal": "trade_press",
+   "hazard": "Other",
+   "severity": "low",
+   "country": "Global",
+   "region": "Global",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWk9fV011MXg0WHlTR2w2VGJxdnZOU1BRZmRHdC0yVXJnalV0UEJDVWZjVktkVlVXZE81UDRyc0VqNy1mWkMwdVVZZ1l4ekU2Y3hqVE92UHNkOFB4MngxNUFFanMzUmY1ZlZDS3FDc1p5MVh0QUVLSzIzdFNLSFlLNmRiNWl3UXpQQXRDTkcxdTRQRjA3R3dRdHZyRm9idWQ2RXZwNUtyT29yYTdsRDJB?oc=5"
   },
   {
    "id": "2593193187f37107",
@@ -2393,7 +2745,7 @@
    "region": "Asia-Pacific",
    "date": "2026-12-15",
    "url": "https://www.mhlw.go.jp/stf/newpage_77917.html",
-   "also_reported": 5
+   "also_reported": 6
   },
   {
    "id": "382d888232e8b30c",
@@ -2550,7 +2902,7 @@
    "region": "Global",
    "date": "2026-12-15",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONVdkMFFQWjdmZ1otMmtNZHFfeDctY2pGajc0bFVFSXhZNXZsaGtlU3hOOEVtdEVKZUlmR25XUEdsQmxsNVhHeTZjbzVzTFhzbWQzX1RTWjFKdEJITzdQTU0yTGZLRHhFd20wVU9MZUVPdEdCVjZ6bW1aWDhXX0pRd3FIVUFLdGJyVTVnbmM2T0hnaW9JLUlhNVFyT1JNX3N4b3ZXWExZWQ?oc=5",
-   "also_reported": 2
+   "also_reported": 3
   },
   {
    "id": "d8e75e46a0464609",
@@ -2746,19 +3098,6 @@
    "region": "Global",
    "date": "2026-12-15",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Mb3Bpc25pRTRMU3IyT0xGakFCUF9zS2dVMnBLRVFlM0dXSkRia1BzM0IxMmdaSFJPSEZNYTNaTi1wX1N5Q2NiWHMtTk80VUQ5VjFDcGZ4ekdCTHAwYnZuYUxjdlUzWUh3c2lPc01MSWRiS3dQREE?oc=5"
-  },
-  {
-   "id": "cacc75d94e3e39d6",
-   "title": "Enhancing Food Safety and Infection Control in Mass Foodservice Operations",
-   "summary": "",
-   "source": "Smart Food Safe (monthly roundups)",
-   "signal": "trade_press",
-   "hazard": "Other",
-   "severity": "low",
-   "country": "Global",
-   "region": "Global",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUkNhODYzUlRsN28tWjhLU1ZYdmRQSmVTdlFqdWw0Nk5aSnBzdHRKb2xJZkdfaHd2c2h2Q05QVnNDRTZ4b25xemFpOWd3MXpqYXpLNHhkOU5aOEdVU0dTaUdZXzVjN3RkNm9LWWRRMlN4aHVoWXZHcUpoVXV5Nm1XZmxndDZfS3UwYkRCdUFzMm9yanppckprRkVfZjl3OTA3RkJ2b25oekdrY2R4QU10MlBn?oc=5"
   },
   {
    "id": "44a47011316b6f52",
@@ -3318,7 +3657,7 @@
    "region": "Asia-Pacific",
    "date": "2026-12-15",
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNN1BUWHM0c0lGVzlOeHpkSkx4bHB2NGRIa3c2LUNCWXdOMk1CNHh0VWRaQTd3Nm80aGFCd3RsYmNpX3h0M0VxckpDS1d5bEtzWkRmbi1TRTRjWWlyQi12RGI5X3hrNlVfV2ZvY0lEdjdGdkw5LTdmN3RVMG1rT0Q3Umg5bXJKZ1U3azVqRU1LajdHWXh4eGRLam1fS2hXWVJfNXBCaTlEX2RuVHZuTDBuSWMwSVVQM09YdnlnZWJGdWxTR3NtOFU3NmVwUHlwUGYzc3BJVHlxc1JxZFpIYWFWZWxlSzFYQXfSAewBQVVfeXFMTmt6N0hVaUZqeVVad1hXeG9MOFZNa2ZHYUhUelZEN05PT0NlazdYaTBWMnVjRlFncE1OM3hBYXN1NmpjUzRoamIzMUZJbkpTRWVXT1BKRmNpMXBwV2tadWQ1MDRTbjVVdmo5LXJsVDFVaXkxVWpfQjA5d2t1SnZWOWVaOGUyVnJsLVc2WHVnQk9nZWxybTNPOGRmZ2FTbzNMRV9NTlFuV0dnYzdpQVhBYjEyZ3FDRHh1UnVoMTJtMFhDdURyU3VSVmJHRmFIS0w1bVgzbkhRR0hwbnc0cTFqUHNWLUFlcWRGcFZBck0?oc=5",
-   "also_reported": 1
+   "also_reported": 2
   },
   {
    "id": "156fbecf993f9acb",
@@ -3423,6 +3762,19 @@
    "region": "Middle East & Africa",
    "date": "2026-12-15",
    "url": "https://leadership.ng/promises-without-price-tags/"
+  },
+  {
+   "id": "6d935d6b39cee820",
+   "title": "Charles O'Donnell",
+   "summary": "",
+   "source": "Agriland",
+   "signal": "trade_press",
+   "hazard": "Other",
+   "severity": "low",
+   "country": "Global",
+   "region": "Global",
+   "date": "2026-12-15",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE01bjVLMy1wRHYzcjFUTURsSUhHelY0UjdWU0dxdDNZM2JKckg3dm44aGFzVF9qWWhGcm5zNGdGQV82eWg5WjFCR2FQbzA1a0pZckNoYVlsY3BrWmNZZzFoMHZn?oc=5"
   },
   {
    "id": "ebda9f57d74c729a",
@@ -3683,7 +4035,7 @@
    "region": "Global",
    "date": "2026-12-14",
    "url": "https://www.confectionerynews.com/Article/2026/12/14/the-future-of-chocolate-trends-challenges-and-opportunities/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-   "also_reported": 10
+   "also_reported": 12
   },
   {
    "id": "524c30f45f3030ba",
@@ -4010,7 +4362,7 @@
    "region": "Asia-Pacific",
    "date": "2026-12-14",
    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSGhpOTlsYi1adzVBRHNFdk52eWN2TzRYT21MdFY2Ump0bmJpYXlFMW9lQzBCQ1pjNUpic1VxUjJDaWtDdE9EWXpvWUJydXVzVkRfVFdEc1ZPMEx6U1NrOEsyN3laNGdzY2V6SG5FalZkRmswLW8yM0Y5bzFkYmptcnhkZWx3OC1jLUhFQXIyWDZRNlA0aTVTaXhIVUN5bkREM3dNWFo5UDQ4X0o5LWp5YXpRcXFlQkl0MmEzREh1VFIycUdyVE1PVEFBc2hqSndWZkhZTnhwTnNXa2xicV8waFZ4eTRRZndfY2xzLXRQR0VNMGoycEkw0gGEAkFVX3lxTFBEOVFicngxd3Z6amJCalpzOHRMUzR5V0xUTzJvTUFUdDNNck9kdVNWd0dvZkc3a3RsWERkN2N3WElkZVE4ZERfTEc1VnBURmdkeWc3aWxfSEw4ajBPUHphV2I0SXoxb3lBLWlNbmxUd0JhaGd4RU9YYlp3WFQ2Tm1ERXVpaUprYjBMaS1iSlBwUHVXRGZnMGtyVW85dWRiejVxOEpwX3piMlZuT0kycVNQb21LMEpNSGRoaGRWMjJ0QjBPQ1o5dU1hX0NRdUMtRlBQQ0lXU2NXbC05VWo2UzJLWGpfQTNEb3h2d3pWUEVRVUU0dGloNkxZbXhiUC1NeDlNZHFH?oc=5",
-   "also_reported": 5
+   "also_reported": 6
   },
   {
    "id": "44fb82df3569fe63",
@@ -4050,7 +4402,7 @@
    "region": "Asia-Pacific",
    "date": "2026-12-14",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWnBJUmFxVWRYNElmYWRuLWg4VUVnbm41SFFjQ0tSRkEtc1IwN1N0TUZ5bEhhNzZwWWhNNnN4NE5QekN3bWN5ZUplb3R6ZTZKMWxUZWxnVUg5SXdmOEFzZWYza2w2QWMzMWplbUx6TW5OMWoyOU00YmthbmpBdDJndXFsUTU1ajZEdE1keXdxZzk3ek9nOGQ5VEdSYXZCaWs?oc=5",
-   "also_reported": 3
+   "also_reported": 4
   },
   {
    "id": "23612c5ff62aa82e",
@@ -5002,7 +5354,7 @@
    "region": "Europe",
    "date": "2026-12-14",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMngzeEJXU1lYVUpUMFRPeHVRTGZTaDFpcTNyYU5lX25mbkVXUUlFUDIyRUxpV1RlaE9BaEhQN01RMHdQYjhmc3BHUHJCRUtDMm4yX1NjbkZfYWNSRUVmdkNURUg2cXpGZXNaeDVGOTZZMk1ZVFJHZjU1VTloNzh6VlMtclAtLW5EQUNFR2VzdGd6eUcxR3NuUkMweFQ5YlJyeGd3?oc=5",
-   "also_reported": 1
+   "also_reported": 2
   },
   {
    "id": "66f5ba774859e930",
@@ -5094,6 +5446,19 @@
    "region": "North America",
    "date": "2026-12-14",
    "url": "https://www.aol.com/articles/3-food-stocks-2027-one-164743000.html"
+  },
+  {
+   "id": "cfb776623efe8547",
+   "title": "Calf Rearing Technician - South Wales & South West job with De Lacy Executive | 1401387351",
+   "summary": "",
+   "source": "Farmers Weekly",
+   "signal": "trade_press",
+   "hazard": "Other",
+   "severity": "low",
+   "country": "Wales",
+   "region": "UK & Ireland",
+   "date": "2026-12-14",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOU01vZ0RwbG1tZ0lldkdDSmc2VWRUZFk2ZFQtaGREdnF3b3F6V0VtWm01cmlOMmlnUmZDczV4OUdzMm9FRUdGTERQeklkNFZLbEk1VEpxRG1lOWJoQXRmdmxFLURfSnk5SHluTTZaeDE3Zjl1V3ZONEJTYVpkckRMWGtTLWhwVVNWaE90TzA2ZjFlRW8?oc=5"
   },
   {
    "id": "a325c9adab5df000",
@@ -5510,7 +5875,7 @@
    "region": "Asia-Pacific",
    "date": "2026-12-13",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBRQWpfeTdOcHZMQXpwUHFGQzdPR0dTYzVJWjctZXdzM3dFZ2VpdlJQWXNqWnNSUVdTelNCUGpQNTBZcjlVYUcxX3JPQTVhV0k4TWlkN3VjZjZJVU82LVpzLXBLaw?oc=5",
-   "also_reported": 1
+   "also_reported": 3
   },
   {
    "id": "fcd8aeb94bd813ee",
@@ -5563,6 +5928,19 @@
    "region": "Global",
    "date": "2026-12-13",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xakpzM2s2dnRCdGZPUlJsMG53dmJ6YlBUQWwyVFkzRHQ1M3QwMUdiQTM4Z3ExdlZVcV9yem02X1ZPNXFQaUx2ZEVSdTJpTk1VclZGQ25ScDVuTHR3ZHZMUmktSDBRUnlwUGZMUUE5akdoNkdiUTdCMA?oc=5"
+  },
+  {
+   "id": "28877d02e8e022e7",
+   "title": "Sesame Seed Suppliers & Prices in New Zealand — Market Overview 2026",
+   "summary": "",
+   "source": "News · Tridge",
+   "signal": "recall",
+   "hazard": "Allergen",
+   "severity": "medium",
+   "country": "New Zealand",
+   "region": "Asia-Pacific",
+   "date": "2026-12-13",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wVWxveDA5SEh2ZEhXNzc1aVloUnpiLUtqV1h2eE1ydXZkNHAwbGp3WVM3X1hEMjlVck1GLWp0eFV0NHl0QUF2OGxlMFlkMWwtOHA3VTVzT21tQ0tyd0ZacHZqbw?oc=5"
   },
   {
    "id": "e12d2bd732e3d848",
@@ -5655,7 +6033,7 @@
    "region": "Global",
    "date": "2026-12-12",
    "url": "https://www.paho.org/en/documents/epidemiological-alert-hantavirus-americas-region-11-december-2026",
-   "also_reported": 8
+   "also_reported": 9
   },
   {
    "id": "6cb38a132df7efd2",
@@ -5840,7 +6218,7 @@
    "region": "UK & Ireland",
    "date": "2026-12-12",
    "url": "https://www.gov.uk/animal-disease-cases-england/bird-flu-sixth-premises-near-driffield-east-riding-of-yorkshire-east-riding-of-yorkshire-aiv2026-slash-46",
-   "also_reported": 7
+   "also_reported": 8
   },
   {
    "id": "d6b5fb444736b28d",
@@ -5920,7 +6298,7 @@
    "region": "Europe",
    "date": "2026-12-12",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSlVWSHpHX0lMdE1kMXl1b3VKNzVvN3hYd3RGOG51MV9IT1dtTFhPVGs0QTZXazVOemtEM1JadWxWbThidnBXTm8xOGI3eTlVbG5RcElrdkFJX2lTV0hPV0d0TFNUanJxdVBFRUExN3ZXM1M0T3kybTFBaWEyZEtnNF9R?oc=5",
-   "also_reported": 7
+   "also_reported": 8
   },
   {
    "id": "544716be09a2fbd8",
@@ -6129,7 +6507,7 @@
    "region": "Europe",
    "date": "2026-12-12",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSTlhc3d1NkVqSW9nWWE4dkhYTmdqZXVWbl9FSWVONWx6SGtQdEZjVTFIZHdOODlUNTFqT05ITjFva0ZqNkw0Y2paMkdqV0kyRVBVdEZnUk4wcU9jeDhQTjU2czEwM3dwTC0wXzhsaFhHVWo3YW4zZ0NmeXJtS2RCdjJZYUZwbGJQOWU0YWdldVBRbjhsTDY2X3pBT1FXcTlQaHV4bGpXS3ZjQV80U1hXVk14d2JRNGYwenhHak5n?oc=5",
-   "also_reported": 4
+   "also_reported": 5
   },
   {
    "id": "96d1015758fb2d72",
@@ -6588,7 +6966,7 @@
    "region": "Europe",
    "date": "2026-12-11",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOEVMdmxxRjZ4QURuUkNrTU5nSGNRZURsaWN0N3hwazVKVWIxVzFOaDFPRmF0TXhoZTZEQ1R0NjN5SWhmbUVyTmhkWFp3cmw1N002STFtcHJTU0Zaem5jQVlTQXg0Y0dqbE10S09lMGxFX2xzM1RlcmdwSzhzVjRUeExLeWxUS2s4ZGM5Z1RHWWpDbndnd0RMVTE3TXU3amtGeTFTTUtJbG8?oc=5",
-   "also_reported": 8
+   "also_reported": 9
   },
   {
    "id": "b5764cc3f5123fb7",
@@ -6667,7 +7045,7 @@
    "region": "Global",
    "date": "2026-12-11",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbVdiYjUwVHl1cXFxWEN6dmhnSHl6OWVybDI0bllkeWdNRnFyZ0YzVUcwVGRVTDhGN1dKLXZCaEtqc2JIZjU3TlprLVNzTzNGa3NWRFV6MTNXMFNrNjVRRHB2RFc1TUd5R210bXZlQmhwbkFZUFV2dFFoSWhvblNjaWtNQzk0bGNRMkVvdzdTMW5BUmNQSjY3UXdpTm16ZF9ZM21WMjk1Mm9TQnZLM1VQYW9ua1FHYUZMS0J6dA?oc=5",
-   "also_reported": 5
+   "also_reported": 6
   },
   {
    "id": "15fe711511fa20cd",
@@ -7501,7 +7879,7 @@
    "region": "Latin America",
    "date": "2026-12-11",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdGNFVjNPTkdOM0RHUnFPZDhmbF9iYmRrQjBxWEhoSVp3a1NQVGV3bHpzR0hSYkpucFNpOE5KWXY1UlEycDB6UUdMM2Y1Uko2Qy1DRmdlcXZmWDNQSlpFajZfRzY3XzExUTQxRnM1akVKQldFRmNIckViWmVMZ25lOHhpM0ZNUnlCNzQzclJlRnNuOTk3V3lRcjY3YmUxMnE1d1dqYlRn?oc=5",
-   "also_reported": 12
+   "also_reported": 14
   },
   {
    "id": "192b957caa47586a",
@@ -7541,7 +7919,7 @@
    "region": "Latin America",
    "date": "2026-12-11",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQzZsSXFqdVRHdkpNSUFrenhWLXZ4QXRFTEsxazM1YkFoVE9RQXluVkVfc0pxdjlibXZEcUFUd20wa2kyUk9rNktsaFI4bXByckg0SlU5aWJ3NS1mUDR5aDV4aDlLMU5LdmxJMHJTSUdYM3QwMGpJY3JrSm9vcE9GVFNrRy0xcEdMc3RLOVYxX3N6THc1aDgxMWZ3?oc=5",
-   "also_reported": 6
+   "also_reported": 7
   },
   {
    "id": "c78c6f6a70a266de",
@@ -8051,7 +8429,33 @@
    "date": "2026-12-11",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbEVxcUpqV2tLb3gtZTJRejhKMGZUTGs1V0RWSjVnc2Joc1NFSEVyWGcwNi0xcnRhN0l0clJIOXo3M3Z0emV6VmswY21fbkpkSGdzVDFldFRieHdaZnJrZXE1WFJwb1hLSXBCMmpTUnc3WWxHeXBWODBBa1UzVzE3c0UtWFFSQkRDeTlRUFhxWkRPbi1xY3BqWnhwTnkzZFgwX25VLUg4RjZpN3VBcVIyQ05ScG1xNFVxNGdqYg?oc=5",
    "company": "Merck / MilliporeSigma (food)",
-   "also_reported": 3
+   "also_reported": 5
+  },
+  {
+   "id": "74a8f837c14ef8c2",
+   "title": "Slatabogie Holsteins cow awarded Supreme Inter-Breed at Winter Fair",
+   "summary": "",
+   "source": "Agriland",
+   "signal": "trade_press",
+   "hazard": "Other",
+   "severity": "low",
+   "country": "Global",
+   "region": "Global",
+   "date": "2026-12-11",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSEYtOFFpVEluUWZ1OU9IT2p4ajM1RFJ5Mi1GRUxvMHVKMm5lTl8yTm05OUJnckw5RnpydFhraWhnemRUOXEwZEgxdWU2UFZzZ0Z3S2VDS3FXazdLNXVPN3NrYmdRVzRlNGFOVUpHWGNzRWNieWpQMU1nU3NEc01scmJrT1VMWm1PRF9lU2lHUzdQYmFxb2o3a1NISDNkLVpqdjNzV0RJRi0?oc=5"
+  },
+  {
+   "id": "03b9ddf5dee875a4",
+   "title": "The Christmas Swim: Diving into the benefits of an increasingly popular tradition",
+   "summary": "",
+   "source": "Irish Examiner (food & farming)",
+   "signal": "trade_press",
+   "hazard": "Other",
+   "severity": "low",
+   "country": "Global",
+   "region": "Global",
+   "date": "2026-12-11",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYjdaUm1UY0hUajFnQ3FYal9Db25XWjBhb0pYVTZLLXRSakVxdUlEejVjOGE4a3ZBNFRjQ1dfWUtxLWp2eHIyZWp1dWNxRHVJZUlXNTc3Zm14ZC0yTXFRdXUyWV9SQmpGUDMtNlhKYUxTUW1DcXFzazlLT2dYT0V2dmsycw?oc=5"
   },
   {
    "id": "4f71e6ca17d5e5a7",
@@ -8522,7 +8926,7 @@
    "region": "Europe",
    "date": "2026-12-10",
    "url": "https://www.foodnavigator.com/Article/2026/12/10/eu-proposes-poultry-cage-ban/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-   "also_reported": 10
+   "also_reported": 11
   },
   {
    "id": "f925066da800921d",
@@ -9370,7 +9774,7 @@
    "region": "Global",
    "date": "2026-12-10",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBOeGE2cUpuOU1NUzNvS3l4cXNYbDNUMEhhc3ZNQVdvbXd4RFRTa183bV9yVm5zdlBvZHJidk9sSXlEXzZscUhucl9hejh0MjVFN19hcDZ0eWxzNkU5cG9lTHBaOA?oc=5",
-   "also_reported": 8
+   "also_reported": 9
   },
   {
    "id": "ad7d948660e858c5",
@@ -9774,6 +10178,19 @@
    "region": "Europe",
    "date": "2026-12-10",
    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORmF1ZFVoQWI1Nng2Z2ttMDRIaWc2ZzFNaTBLejBrVm9XV1AzZHNfX0lSQXEzald1dmcwVjBPNzh2UGlxWFQzZUVkc1VYUko1NnU5eW9kbVNQUDdGTUl3YUtRZVpkUC1qOHpod0Y3UFBiRlU2ZW0xaHFuUm9CMnRQQ3k0eVpuUkJZbGdxVUtjeEZmUndhcnQzWU9nSXhYb20zWmFVaVMxeTIySFVLOTlfcWM4bjg3TFFoanZscTA5cUp5NE9BMTd6c3ZMcXVsZEVZRGxLa0lDTGVFblYwbGVjcUVVai1KX0VRM2xha3BoenhDV0tlQVQ0S2FB?oc=5"
+  },
+  {
+   "id": "58276a96f34ca041",
+   "title": "Gabrielle Colleran: My tears at our meeting with the health minister were ones of frustration",
+   "summary": "",
+   "source": "Irish Examiner (food & farming)",
+   "signal": "trade_press",
+   "hazard": "Other",
+   "severity": "low",
+   "country": "Global",
+   "region": "Global",
+   "date": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JWVlaS01sdHdkRnd4RVcxWkpMd0hoUDZOb0Rvd0VEcDZXX09jcjhUWEpGMlFWSXF0ekY3bjhMeEE0OUZGdkR4YjB6Z3QwU180Rzd5dWxVaURsdzBpSV9sT3pxVDc3eXF2SHBDUXAySWlsaV9WeFFsQnotbWM?oc=5"
   },
   {
    "id": "d7b5d1e05dcd90e4",
@@ -10191,7 +10608,7 @@
    "region": "Global",
    "date": "2026-12-09",
    "url": "https://www.dairyreporter.com/Article/2026/12/09/protein-rich-dairy-demand-surges-as-global-milk-supply-growth-slows/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-   "also_reported": 10
+   "also_reported": 11
   },
   {
    "id": "449bfa3c2ec29fe9",
@@ -10739,7 +11156,7 @@
    "region": "Europe",
    "date": "2026-12-09",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZHFaSXY2aU44bEpHZGNDSzJQbk52eExPSFRqNEQ3RUcyd3pmWVhSZ3ZHc2pwYWs3dXlUYjJTdTh0dnp0RmllTkNBaVhhNnhyczdXVVJqNC0wRnB6akZyQjEydm9NQXZIeDVHbDVIcThlZ29MOVFKOHR0SjRBYTNjRmdVb1Rmdw?oc=5",
-   "also_reported": 3
+   "also_reported": 4
   },
   {
    "id": "e977f5a5f7402d54",
@@ -10766,7 +11183,7 @@
    "region": "Asia-Pacific",
    "date": "2026-12-09",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYWQxYm5LckE5NjZrM3FiTDJNOTNHRXpMYW1yZmYwT1J2VkpwbWp5X1JnOE1BYnhMMTFyZFRyMXAxVmN4dDNmUDZIZkV0SEtzOWF6Vjk5ZWtLVklsS2dFUXI0NzJUOEUxTWtxamhoY0U5WUp3T3lBNTFsTDM0MlFpZnVMX1ktenk0YU8tQzh3V3BOOWxKSEFqRUE0VTI3VVBzYmF3OXRtRV9MV3dYSW1odkF3?oc=5",
-   "also_reported": 10
+   "also_reported": 11
   },
   {
    "id": "e3ab5f5b74da4617",
@@ -10897,7 +11314,7 @@
    "region": "Global",
    "date": "2026-12-09",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY1RXdXpXMXVSemFHTXhTTFIyaDROUjk0ZlJMU05tMXhwVzZpSmhlZ1N2RUFTb2ZxeS1wVHpGM3VKeFMtdUhheTBzQ3dYQldveWh6b3FzazQ5dUJfVzF0X24zcWdEang0d3Etek9IU3F6eEVGQVVCV2Q5VXpMU0Z2ZHdPWENTWG9ad1JaWDdhTW5WWmtYZ0haWER4MA?oc=5",
-   "also_reported": 8
+   "also_reported": 9
   },
   {
    "id": "66231b5eddd2f16b",
@@ -12413,6 +12830,19 @@
    "company": "Merck / MilliporeSigma (food)"
   },
   {
+   "id": "f5ad92607f80d735",
+   "title": "Monkeypox alarm in Canada! Outbreak declared in Toronto",
+   "summary": "",
+   "source": "News · Haberler.com",
+   "signal": "outbreak",
+   "hazard": "Other",
+   "severity": "low",
+   "country": "Canada",
+   "region": "North America",
+   "date": "2026-12-09",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSTB2d1Nrc29UNXpXS2RHVldsQUIyMDJVcFh4S2JsTUp0cXlGcDZyaXFNTkJJUkpSbE4tSE5kVl9vUC1KaUU4Y2RJNUltZkFVekN0dWItQmVlZXlpNXBoTnZuSy1BT0trazFDQjhfYmFsbVJRSkpTcktLUjJMU1dWM2gxdnc4Zw?oc=5"
+  },
+  {
    "id": "343a6e74450d8ebd",
    "title": "Canned vegetables, some sold at Walmart, recalled because of undeclared wheat",
    "summary": "Blue Chip Group of Salt Lake City, UT, is recalling Augason Farms Vegetable Medley because it may contain undeclared wheat allergen. People who have an allergy or sensitivity to wheat run the risk of serious or life-threatening allergic reaction if they consume these products.  Augason Farms Vegetable Medley was",
@@ -13105,7 +13535,7 @@
    "region": "Global",
    "date": "2026-12-08",
    "url": "https://www.foodnavigator.com/Article/2026/12/08/danone-usa-mars-launch-5-year-regenerative-dairy-partnership/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-   "also_reported": 14
+   "also_reported": 15
   },
   {
    "id": "f36c6153f5b3e124",
@@ -13472,7 +13902,7 @@
    "region": "UK & Ireland",
    "date": "2026-12-08",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZHA2RTdONVRIakxvWmtnQmZGXzRmLWFsVlFtZEZTSkp6OWtaRnplLTgyeWtFa1B5QXItVFlqNG9qOXdIMmo2QnRsYXdpQmRuZ0s5bWxpRTJhWVBJcFZGU3ljWkxtNnFLdlJKZl8wTlM1Wk8zTzdFalBkbjRqVFEtTlpZTUxXSlp3a2l2cDNLdk7SAZYBQVVfeXFMUExCS0dGQUlidkEtNDE3R2ZtSkJyUTRnaWxuOXJVRXN6RWhtdkdlTnpoX2pqM25oeGpkT0wtTEJDc1pmX0k0Smd3NVI0S2VOQ2NBLTZEcFRVaEhRcjlRd2ZGODhxd1Zad0tvbFoyRUktWF9TRFNPeU1UMHJvejlpSXpsclJ5enBQMlVMc1hVLVZlTHJ0bjN3?oc=5",
-   "also_reported": 8
+   "also_reported": 10
   },
   {
    "id": "19a53db815684c18",
@@ -13486,7 +13916,7 @@
    "region": "UK & Ireland",
    "date": "2026-12-08",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Ca3EtQWh0NzVlUHQzQXpqejZvZmYyVjlEdXQ4eXN3RklpQjEyWmw3RW40cTN6cGlaSmJodlZOTkdHUmFieEdIcjlnTVZLdEU?oc=5",
-   "also_reported": 1
+   "also_reported": 2
   },
   {
    "id": "b654d5bdba9dbaf0",
@@ -13513,7 +13943,7 @@
    "region": "UK & Ireland",
    "date": "2026-12-08",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcTlieEt6eWd6NmhOSlVULUdOMldicXVhWnhwV09YaUJ1LUR5QmlIMmtLQXF2Ti14clZBbDRlUmlxVkZ2ZGlvcTRYaGRmSF9iWHNSN0JxVjIzaGFWRkl0S2NhYUNtNUZnSFFZT2RkNUx1ME1VWVhPLWNfcWVkVGxHRlpRMA?oc=5",
-   "also_reported": 1
+   "also_reported": 2
   },
   {
    "id": "d437df74d736e9e2",
@@ -16308,6 +16738,32 @@
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc2Fob3A3NWttY2JwUFpjR21tUFVPazc2VWRxS0RmdjRlMEtzS0U4enh4WGhMalZjdHM2TUZqTmFyLVpQeVpha2psUWlYcndaQnpwNGNjMm9YajhiVWRhV1NfSmt1QnFra3BJMTd5YVdQX2N5YVo2Z2UzZVpFOFdWUzBlR0lWT3hkX05oamxQcFFlZmg4Qy1jTnBLM1YxSFZRWlFkSm5oWFY?oc=5"
   },
   {
+   "id": "414c18d27558eeb2",
+   "title": "Egypt, UK coordinate investigation into 71 E. coli cases among British tourists - Health - Egypt",
+   "summary": "",
+   "source": "News · Ahram Online",
+   "signal": "outbreak",
+   "hazard": "E. coli / STEC",
+   "severity": "high",
+   "country": "United Kingdom",
+   "region": "UK & Ireland",
+   "date": "2026-12-07",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBub3A1S2ExV2I5UGJYUTVxQktJZEpXTzJfUmlSaWhELW1qSTkzZXZMTVItY2YwdUVwMmVsRHUtWjNMRnNDTk5ncG1MSlg4VTIySGc4WVZtTlc?oc=5"
+  },
+  {
+   "id": "82f0479ff4a10b8b",
+   "title": "Items Tagged with 'ETEC'",
+   "summary": "",
+   "source": "Food Safety Magazine",
+   "signal": "trade_press",
+   "hazard": "Other",
+   "severity": "low",
+   "country": "Global",
+   "region": "Global",
+   "date": "2026-12-07",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKcmp4ZzZwaEtWV3BpOUlobW1JVmgwZkZHNmlhX3ZQV2p3enMtTWNCbEQyN1hHdUNFcHRtMGNkSUw5aTVKaW1uZDlZX3Y1MVhfNEo1ZDc2OWxUdw?oc=5"
+  },
+  {
    "id": "6de798d20ffb61b4",
    "title": "Charring vegetables in a pan",
    "summary": "",
@@ -16501,7 +16957,7 @@
    "region": "Middle East & Africa",
    "date": "2026-12-06",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSmRfTGdBdUxIZE45T1FhZXhMT21mVTVuMFJGVHhlWXhlZ3F5MUtMTkRDTlI0Yk1TdzFUckw4RlBmU01ia0JkdGZiblVkWHVZV09jemw3Rm9wdXNlUFlYRTl5cWFLa004cm5TTDZjOXJpNTg3S0JPNHB3emtKZ0VNN21rZVp1TEVwUkhqR01tYkMtNUw1TC1rUzUzQ01kR29Y?oc=5",
-   "also_reported": 18
+   "also_reported": 19
   },
   {
    "id": "f521fcb4c60d7a09",
@@ -17865,7 +18321,7 @@
    "region": "Global",
    "date": "2026-12-04",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOXI0WlRjRG16Yzg4Wi15cGt0Z3R4Q2hyYXk5OWRNUUtBTXdFb2hhMENfNExFZy1tMW81WURNR2Z0eEFaNXRVTU5CdVE1SE5Hd2stU2VQUXR0N3FldTdNUE1Ldll0TE1JcWotRk5tbjVJOVU5b2tqY3g4ZXhvVlprTWZ4bEJIemVWbnc?oc=5",
-   "also_reported": 44
+   "also_reported": 46
   },
   {
    "id": "db230ee76f8a75b3",
@@ -18614,7 +19070,7 @@
    "region": "Asia-Pacific",
    "date": "2026-12-04",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObnVkUmlWME9uTHY5bkI4cnNRMVFqUWxXZjVmaXlxLWprWWhTZkE1OUR5dmE4ZjZud2R6SDVuMWtTOHA1ODVuN1JSTGk1clhuNlRfdmlwOWVxRkQ3OHNCenQtUTJqTy1tMzZqY0ZPVVMtSlZpRWdwNUxpanVkNFVmMk5IdHcxYmlYV0I1dGZoeTU3OU1ncy00VmFSOW1CcTI2RHd5ZlBuX2FiYl9ranZCTEo4TklhU1lqaWVQVVAxUXJCN0E0Wk1pODl3OUNIX0tTemFQc0IxMDg?oc=5",
-   "also_reported": 20
+   "also_reported": 21
   },
   {
    "id": "47255deebcf63a3b",
@@ -18865,6 +19321,19 @@
    "region": "Europe",
    "date": "2026-12-04",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYXItUGsyazk5dUcydGotVThQVGlFbnRHcU1Ld2pTUTlqRFVyZlUtZkp1dkhtZ3Y5OUoxLTh6cV9FV1lERDRSY0xpUnF1SVNFckJNVE9XSHRCODNJeFY0VlBMRUNNbndka2QzMl9paVozYkhGdW1ucEVSUlUxRW52SUZqbkdHTFBDOFhueXhaTUtHNzZhcXhn?oc=5"
+  },
+  {
+   "id": "f36bcbcec05df665",
+   "title": "Udder nonsense: Social media is full of cow pies when it comes to raw milk",
+   "summary": "",
+   "source": "News · CIDRAP",
+   "signal": "outbreak",
+   "hazard": "Allergen",
+   "severity": "medium",
+   "country": "United States",
+   "region": "North America",
+   "date": "2026-12-04",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTzRpd0w2MkkzRlNFZlVQS20zd2QzNHZGUENBckVwNjlqWlZwWGNuVTFpaHNyWlhyNm9RLXNHX1VyYk9YdFhscHVMbndJaEkxOGVjZHlMQ0FVR01MeFhuZkpYeTlPNHdlcVBFSk9WNzRHSXZmWEIxRUV3eTBBZEZleTBxMEtmaHZTcVphZVRqNUpzSjI3OEZ6aUEzcjZneDRBNVdfOXpPT3lmbi1zc0E?oc=5"
   },
   {
    "id": "0908a6d8f40c747c",
@@ -21119,7 +21588,7 @@
    "region": "Global",
    "date": "2026-12-02",
    "url": "https://supplement.ge/food-alerts/2026/fsa-prin-56-2026-asda-recalls-various-exceptional-by-asda-frozen-products-because-of-inadequate-c/",
-   "also_reported": 27
+   "also_reported": 28
   },
   {
    "id": "23b9056db8f52559",
@@ -22649,7 +23118,7 @@
    "region": "North America",
    "date": "2026-12-02",
    "url": "https://www.accessdata.fda.gov/scripts/ires/?Product=H-0250-2027",
-   "also_reported": 45
+   "also_reported": 48
   },
   {
    "id": "b63b65741777ba94",
@@ -22689,7 +23158,7 @@
    "region": "North America",
    "date": "2026-12-02",
    "url": "https://www.accessdata.fda.gov/scripts/ires/?Product=H-0257-2027",
-   "also_reported": 30
+   "also_reported": 32
   },
   {
    "id": "0b49eb194a5bc55e",
@@ -22703,7 +23172,7 @@
    "region": "North America",
    "date": "2026-12-02",
    "url": "https://www.accessdata.fda.gov/scripts/ires/?Product=H-0260-2027",
-   "also_reported": 15
+   "also_reported": 16
   },
   {
    "id": "25c1dc5af247b6a6",
@@ -26419,7 +26888,7 @@
    "region": "UK & Ireland",
    "date": "2026-11-29",
    "url": "https://www.gov.uk/animal-disease-cases-england/bird-flu-third-near-driffield-east-riding-of-yorkshire-east-riding-of-yorkshire-aiv2026-slash-40",
-   "also_reported": 32
+   "also_reported": 33
   },
   {
    "id": "4466faaa1881a0a7",
@@ -29528,7 +29997,7 @@
    "region": "Global",
    "date": "2026-11-26",
    "url": "https://supplement.ge/food-alerts/2026/fsa-prin-55-2026-co-op-recalls-co-op-king-prawns-in-a-chilli-coriander-marinade-because-of-inco/",
-   "also_reported": 43
+   "also_reported": 44
   },
   {
    "id": "d361eee61708fa27",
@@ -33918,7 +34387,7 @@
    "region": "North America",
    "date": "2026-11-25",
    "url": "https://www.accessdata.fda.gov/scripts/ires/?Product=H-0216-2027",
-   "also_reported": 29
+   "also_reported": 30
   },
   {
    "id": "3aeef8ff9c413902",
@@ -38513,7 +38982,7 @@
    "region": "UK & Ireland",
    "date": "2026-11-21",
    "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-54-2026",
-   "also_reported": 49
+   "also_reported": 50
   },
   {
    "id": "598366eb32d9f318",
@@ -43743,7 +44212,7 @@
    "region": "North America",
    "date": "2026-11-18",
    "url": "https://www.accessdata.fda.gov/scripts/ires/?Product=H-0208-2027",
-   "also_reported": 90
+   "also_reported": 92
   },
   {
    "id": "5f00c5e3d6b1dfa9",
@@ -47386,7 +47855,7 @@
    "region": "UK & Ireland",
    "date": "2026-11-13",
    "url": "https://supplement.ge/food-alerts/2026/fsa-aa-53-2026-tesco-recalls-various-tesco-steak-and-guinness-pie-products-because-of-undeclare/",
-   "also_reported": 49
+   "also_reported": 50
   },
   {
    "id": "e64f602242477a1f",
@@ -49321,7 +49790,7 @@
    "region": "North America",
    "date": "2026-11-11",
    "url": "https://www.accessdata.fda.gov/scripts/ires/?Product=H-0192-2027",
-   "also_reported": 49
+   "also_reported": 50
   },
   {
    "id": "133611fd5d805873",
@@ -51015,7 +51484,7 @@
    "region": "North America",
    "date": "2026-11-04",
    "url": "https://www.accessdata.fda.gov/scripts/ires/?Product=H-0181-2027",
-   "also_reported": 98
+   "also_reported": 100
   },
   {
    "id": "6d8dfa62a10a66fa",
@@ -51198,7 +51667,7 @@
    "region": "UK & Ireland",
    "date": "2026-11-02",
    "url": "https://www.coeliac.org.uk/food-alerts/",
-   "also_reported": 98
+   "also_reported": 100
   },
   {
    "id": "633679eaad6b8fdd",
@@ -51369,7 +51838,7 @@
    "region": "North America",
    "date": "2026-10-28",
    "url": "https://www.accessdata.fda.gov/scripts/ires/?Product=H-0162-2027",
-   "also_reported": 356
+   "also_reported": 358
   },
   {
    "id": "e66f482991133c25",
@@ -51396,7 +51865,7 @@
    "region": "North America",
    "date": "2026-10-28",
    "url": "https://www.accessdata.fda.gov/scripts/ires/?Product=H-0120-2027",
-   "also_reported": 166
+   "also_reported": 168
   },
   {
    "id": "6029bbcf2cb507e4",
@@ -51424,7 +51893,7 @@
    "region": "North America",
    "date": "2026-10-28",
    "url": "https://www.accessdata.fda.gov/scripts/ires/?Product=H-0159-2027",
-   "also_reported": 53
+   "also_reported": 54
   },
   {
    "id": "efb995b0f08c7849",
@@ -51822,7 +52291,7 @@
    "region": "UK & Ireland",
    "date": "2026-10-26",
    "url": "https://www.coeliac.org.uk/food-alerts/",
-   "also_reported": 49
+   "also_reported": 50
   },
   {
    "id": "085f335815041f1b",
@@ -52109,7 +52578,7 @@
    "region": "UK & Ireland",
    "date": "2026-10-14",
    "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-45-2026-update-1",
-   "also_reported": 49
+   "also_reported": 50
   },
   {
    "id": "27d7d1ef86dcdbdc",
@@ -52383,7 +52852,7 @@
    "region": "UK & Ireland",
    "date": "2026-09-25",
    "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-47-2026-update-1",
-   "also_reported": 49
+   "also_reported": 50
   },
   {
    "id": "03f7c8f116edf7e4",
@@ -52697,479 +53166,6 @@
    "region": "UK & Ireland",
    "date": "2026-08-25",
    "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-41-2026"
-  },
-  {
-   "id": "f8d01a59fbe2ebd1",
-   "title": "Lessons from a 2025 UK listeriosis outbreak linked to home-delivered cook-chill meals",
-   "summary": "",
-   "source": "Food Safety Magazine",
-   "signal": "trade_press",
-   "hazard": "Other",
-   "severity": "low",
-   "country": "United Kingdom",
-   "region": "UK & Ireland",
-   "date": "2026-08-24",
-   "url": "https://www.food-safety.com/articles/11756-learnings-from-a-2025-uk-listeriosis-outbreak-linked-to-home-delivered-cook-chill-meals"
-  },
-  {
-   "id": "bab593c0809ffc6b",
-   "title": "Liberia: Floods - Aug 2026",
-   "summary": "Affected country: Liberia   Glide: FL-2026-000175-LBR   Between 19 and 26 August 2026, Liberia experienced a prolonged period of heavy rainfall that affected multiple parts of the country. Initial flooding and localized impacts were reported from 19 August onwards in several communities; however, the situation deteriorated significantly on 24 August 2026, when exceptionally intense rainfall caused",
-   "source": "ReliefWeb disasters",
-   "signal": "weather",
-   "hazard": "Weather / climate",
-   "severity": "medium",
-   "country": "Global",
-   "region": "Global",
-   "date": "2026-08-24",
-   "url": "https://reliefweb.int/disaster/fl-2026-000175-lbr"
-  },
-  {
-   "id": "21f216232d571751",
-   "title": "Summit Foods is recalling various products because of possible contamination with Shiga-toxin producing E. coli (STEC)",
-   "summary": "Summit Foods is recalling various products",
-   "source": "UK Food Standards Agency alerts",
-   "signal": "recall",
-   "hazard": "E. coli / STEC",
-   "severity": "high",
-   "country": "United Kingdom",
-   "region": "UK & Ireland",
-   "date": "2026-08-21",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-40-2026"
-  },
-  {
-   "id": "5d9bba9b9cd041f1",
-   "title": "UK officials declare fatal Salmonella outbreak, 207 people affected",
-   "summary": "",
-   "source": "Just Food",
-   "signal": "trade_press",
-   "hazard": "Salmonella",
-   "severity": "high",
-   "country": "United Kingdom",
-   "region": "UK & Ireland",
-   "date": "2026-08-19",
-   "url": "https://www.just-food.com/newsletters/uk-salmonella-outbreak"
-  },
-  {
-   "id": "b0fbe62b1cf47070",
-   "title": "A.Vogel Ltd recalls Rapunzel bioSnacky Das Original Red Clover – Seeds for Sprouts and Seedlings because of contamination with E. coli (STEC)",
-   "summary": "A.Vogel recalls Rapunzel bioSnacky Das Original Red Clover",
-   "source": "UK Food Standards Agency alerts",
-   "signal": "recall",
-   "hazard": "E. coli / STEC",
-   "severity": "high",
-   "country": "United Kingdom",
-   "region": "UK & Ireland",
-   "date": "2026-08-10",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-39-2026"
-  },
-  {
-   "id": "aebcd48b13da0068",
-   "title": "Greencore recalls three pasta products because of possible contamination with Listeria monocytogenes",
-   "summary": "Greencore recalls three pasta products",
-   "source": "UK Food Standards Agency alerts",
-   "signal": "recall",
-   "hazard": "Listeria",
-   "severity": "high",
-   "country": "United Kingdom",
-   "region": "UK & Ireland",
-   "date": "2026-08-07",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-38-2026"
-  },
-  {
-   "id": "fa50ef2a2c62f145",
-   "title": "Sierra Leone: Flash Floods - Aug 2026",
-   "summary": "Affected country: Sierra Leone   Glide: FF-2026-000152-SLE   On the night of 3 August 2026, Freetown experienced approximately six consecutive hours of exceptionally heavy rainfall, triggering widespread flash flooding, severe soil erosion, and multiple slope and structural failures across several densely populated urban and peri-urban communities. [...] Unlike the localized flooding commonly expe",
-   "source": "ReliefWeb disasters",
-   "signal": "weather",
-   "hazard": "Weather / climate",
-   "severity": "medium",
-   "country": "Global",
-   "region": "Global",
-   "date": "2026-08-03",
-   "url": "https://reliefweb.int/disaster/ff-2026-000152-sle"
-  },
-  {
-   "id": "1a36460d9aab2fe4",
-   "title": "ASR Solutions Ltd recalls Lay's Sour Cream & Dill Crisps because of undeclared allergens",
-   "summary": "ASR Solutions Ltd recalls Lay's Sour Cream & Dill Crisps",
-   "source": "UK Food Standards Agency alerts",
-   "signal": "allergen",
-   "hazard": "Allergen",
-   "severity": "medium",
-   "country": "United Kingdom",
-   "region": "UK & Ireland",
-   "date": "2026-07-31",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-40-2026"
-  },
-  {
-   "id": "b16b25d95a290f07",
-   "title": "Neogen: core food safety revenue +5.8% in Q4 FY2026, strongest in three years; Petrifilm production moving to Lansing from November",
-   "summary": "",
-   "source": "Neogen",
-   "signal": "competitor",
-   "hazard": "Financials",
-   "severity": "low",
-   "country": "United States",
-   "region": "Global",
-   "date": "2026-07-30",
-   "url": "https://www.feedstrategy.com/business-markets/news/15831311/neogen-posts-strongest-food-safety-unit-growth-since-2023-in-q4",
-   "company": "Neogen"
-  },
-  {
-   "id": "0b3812ec2fadb704",
-   "title": "Myanmar: Floods - Jul 2026",
-   "summary": "Affected country: Myanmar   Glide: FL-2026-000141-MMR   Heavy and continuous monsoon rainfall caused rising water levels and flooding across low-lying and flood-prone areas of Ayeyarwady Region. The situation escalated on 30 July 2026, when an embankment near Myit Kyo Village in Laymyatna Township breached, and floodwaters rapidly entered Laymyatna town and surrounding communities. The flooding ha",
-   "source": "ReliefWeb disasters",
-   "signal": "weather",
-   "hazard": "Weather / climate",
-   "severity": "medium",
-   "country": "Global",
-   "region": "Global",
-   "date": "2026-07-30",
-   "url": "https://reliefweb.int/disaster/fl-2026-000141-mmr"
-  },
-  {
-   "id": "0b8dbccb67209f2a",
-   "title": "UK food safety incidents increased 14 percent in 2025–26",
-   "summary": "",
-   "source": "Food Safety Magazine",
-   "signal": "trade_press",
-   "hazard": "Other",
-   "severity": "medium",
-   "country": "United Kingdom",
-   "region": "UK & Ireland",
-   "date": "2026-07-29",
-   "url": "https://www.food-safety.com/articles/topic/296?page=18"
-  },
-  {
-   "id": "d5e7c38c9846499d",
-   "title": "Bon Bons Wholesale Ltd recalls various chocolate products because of undeclared milk and soya",
-   "summary": "",
-   "source": "UK Food Standards Agency alerts",
-   "signal": "allergen",
-   "hazard": "Allergen",
-   "severity": "medium",
-   "country": "United Kingdom",
-   "region": "UK & Ireland",
-   "date": "2026-07-25",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-39-2026"
-  },
-  {
-   "id": "c7757265f45737b8",
-   "title": "Graham’s Family Dairy recalls Graham’s Family Dairy Semi-Skimmed Milk due to the presence of veterinary medicines including antibiotics (penicillin)",
-   "summary": "",
-   "source": "UK Food Standards Agency alerts",
-   "signal": "recall",
-   "hazard": "Allergen",
-   "severity": "medium",
-   "country": "United Kingdom",
-   "region": "UK & Ireland",
-   "date": "2026-07-22",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-37-2026"
-  },
-  {
-   "id": "c8e2c26720858f0a",
-   "title": "El Niño forecast to peak Nov 2026–Jan 2027, with knock-on food cost and supply chain effects into 2027",
-   "summary": "",
-   "source": "FoodNavigator",
-   "signal": "trade_press",
-   "hazard": "Weather / climate",
-   "severity": "medium",
-   "country": "Global",
-   "region": "Global",
-   "date": "2026-07-21",
-   "url": "https://www.foodnavigator.com/Article/2026/07/21/how-el-nino-could-reshape-food-costs-and-supply-chains-until-2027/"
-  },
-  {
-   "id": "747a739d2e1364c5",
-   "title": "Waitrose & Partners recall Waitrose & Partners 8 Chocolate Chip Brioche Rolls because they may contain pieces of hard plastic and metal",
-   "summary": "",
-   "source": "UK Food Standards Agency alerts",
-   "signal": "recall",
-   "hazard": "Foreign body",
-   "severity": "medium",
-   "country": "United Kingdom",
-   "region": "UK & Ireland",
-   "date": "2026-07-21",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-36-2026"
-  },
-  {
-   "id": "e0935c70a685b495",
-   "title": "Afghanistan: Flash Floods - Jul 2026",
-   "summary": "Affected country: Afghanistan   Glide: FF-2026-000120-AFG   Heavy and continuous rainfall on 20 July triggered flash flooding in several areas of eastern Afghanistan. The impacts have varied significantly between locations with the most severe impacts reported in Parun City, Nuristan Province, alongside flooding in Torkham, Nangarhar Province, and Alingar District, Laghman Province. Parun City was",
-   "source": "ReliefWeb disasters",
-   "signal": "weather",
-   "hazard": "Weather / climate",
-   "severity": "medium",
-   "country": "Global",
-   "region": "Global",
-   "date": "2026-07-20",
-   "url": "https://reliefweb.int/disaster/ff-2026-000120-afg",
-   "also_reported": 33
-  },
-  {
-   "id": "207320d80e0de5b8",
-   "title": "Update 1: PepsiCo recalls Doritos Chilli Heatwave because of undeclared milk",
-   "summary": "Update 1: PepsiCo recalls Doritos Chilli Heatwave",
-   "source": "UK Food Standards Agency alerts",
-   "signal": "allergen",
-   "hazard": "Allergen",
-   "severity": "medium",
-   "country": "United Kingdom",
-   "region": "UK & Ireland",
-   "date": "2026-07-18",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-38-2026-update-1",
-   "also_reported": 49
-  },
-  {
-   "id": "053d3cbf6907ad9e",
-   "title": "Lidl Northern Ireland recalls 1001 Delights Dubai Style Pistachio Ice Cream because of undeclared cashew (nuts)",
-   "summary": "Lidl Northern Ireland is recalling 1001 Delights Dubai Style",
-   "source": "UK Food Standards Agency alerts",
-   "signal": "allergen",
-   "hazard": "Allergen",
-   "severity": "medium",
-   "country": "United Kingdom",
-   "region": "UK & Ireland",
-   "date": "2026-07-14",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-37-2026"
-  },
-  {
-   "id": "4da9a5e350d433d6",
-   "title": "Kyrgyzstan: Flash Floods - Jul 2026",
-   "summary": "Affected country: Kyrgyzstan   Glide: FL-2026-000114-KGZ   On 13 July 2026, at approximately 19:30 local time, intense short-duration rainfall over the mountainous catchment areas of Nooken district triggered mudflows along two separate channels. The Besh-Korgon channel overflowed and inundated the lower streets of Kochkor-Ata city, destroying 3 electricity poles in the Besh-Korgon settlement. Sim",
-   "source": "ReliefWeb disasters",
-   "signal": "weather",
-   "hazard": "Weather / climate",
-   "severity": "medium",
-   "country": "Global",
-   "region": "Global",
-   "date": "2026-07-13",
-   "url": "https://reliefweb.int/disaster/fl-2026-000114-kgz"
-  },
-  {
-   "id": "a2569e4635710db3",
-   "title": "Capri Sun UK recalls specific batches of Capri-Sun Orange 10 pack because they contain some cartons of Capri-Sun Zero which were filled with the full sugar variety",
-   "summary": "",
-   "source": "UK Food Standards Agency alerts",
-   "signal": "recall",
-   "hazard": "Other",
-   "severity": "low",
-   "country": "United Kingdom",
-   "region": "UK & Ireland",
-   "date": "2026-07-11",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-34-2026"
-  },
-  {
-   "id": "9f36b5680adb42fe",
-   "title": "Tajikistan: Floods - Jul 2026",
-   "summary": "Affected country: Tajikistan   Glide: FL-2026-000111-TJK   On 11 July 2026, at approximately 15:40 local time, following intense rainfall, flash floods and mudflows affected the villages of Darg and Kazdon in Shamtuch Jamoat, Ayni District, Sughd Region. The disaster caused significant damage to residential houses, auxiliary structures, agricultural land, drinking water supply and irrigation syste",
-   "source": "ReliefWeb disasters",
-   "signal": "weather",
-   "hazard": "Weather / climate",
-   "severity": "medium",
-   "country": "Global",
-   "region": "Global",
-   "date": "2026-07-11",
-   "url": "https://reliefweb.int/disaster/fl-2026-000111-tjk"
-  },
-  {
-   "id": "38a7856ea55b8392",
-   "title": "M&S recalls M&S Food Truffle Gouda due to the presence of Listeria Monocytogenes",
-   "summary": "M&S recalls M&S Food Truffle Gouda (Listeria)",
-   "source": "UK Food Standards Agency alerts",
-   "signal": "recall",
-   "hazard": "Listeria",
-   "severity": "high",
-   "country": "United Kingdom",
-   "region": "UK & Ireland",
-   "date": "2026-07-08",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-33-2026",
-   "also_reported": 1
-  },
-  {
-   "id": "d0ff5ae4614a03a8",
-   "title": "Herbal product for smoking ; ECOCANNA ; Cyborg",
-   "summary": "Via OECD GlobalRecalls.",
-   "source": "OECD GlobalRecalls (food & beverage)",
-   "signal": "recall",
-   "hazard": "Other",
-   "severity": "low",
-   "country": "Czechia",
-   "region": "Europe",
-   "date": "2026-07-06",
-   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10099388"
-  },
-  {
-   "id": "f4ced094f0a3269e",
-   "title": "Bangladesh: Flash Floods - Jul 2026",
-   "summary": "Affected country: Bangladesh   Glide: FL-2026-000109-BGD   A monsoon depression persisting over south Jharkhand and adjoining Odisha, India, combined with a strong active monsoon current over the North Bay of Bengal, is bringing heavy to very heavy rainfall to Cox's Bazar, Bandarban and Chattogram districts from 6 to 9 July 2026. [...] In the 24 hours to 6:00 AM on 7 July, BMD recorded 283 mm of r",
-   "source": "ReliefWeb disasters",
-   "signal": "weather",
-   "hazard": "Weather / climate",
-   "severity": "medium",
-   "country": "Global",
-   "region": "Global",
-   "date": "2026-07-05",
-   "url": "https://reliefweb.int/disaster/fl-2026-000109-bgd"
-  },
-  {
-   "id": "ee437c7b8556fe48",
-   "title": "Dundeis UK Ltd recalls Minton & Donello Organic White Orzo because of undeclared wheat (gluten)",
-   "summary": "Dundeis UK Ltd recalls Minton & Donello Organic White Orzo",
-   "source": "UK Food Standards Agency alerts",
-   "signal": "allergen",
-   "hazard": "Allergen",
-   "severity": "medium",
-   "country": "United Kingdom",
-   "region": "UK & Ireland",
-   "date": "2026-07-03",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-35-2026"
-  },
-  {
-   "id": "e2d60a08a9d5a80c",
-   "title": "Capsicana recalls Capsicana Easy Going Mild Salsa because of undeclared barley (gluten) and mustard",
-   "summary": "Capsicana recalls Capsicana Easy Going Mild Salsa",
-   "source": "UK Food Standards Agency alerts",
-   "signal": "allergen",
-   "hazard": "Allergen",
-   "severity": "medium",
-   "country": "United Kingdom",
-   "region": "UK & Ireland",
-   "date": "2026-07-03",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-36-2026"
-  },
-  {
-   "id": "22933028df99ba71",
-   "title": "Canadian Officials Caught More Than 150,000 Kilos of Fraudulent Food in 2024–2025",
-   "summary": "",
-   "source": "Food Safety Magazine",
-   "signal": "trade_press",
-   "hazard": "Other",
-   "severity": "low",
-   "country": "Global",
-   "region": "Global",
-   "date": "2026-07-03",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ1RzQmhVTTBVbWJpaXRJRTJjaUlWUkpPLWx5bTlrbVhwdFItb1lvZDVUZTI2VE96Y3dyLTFCY093eXItcG9nZUxSalBxU3ZTOHA4UEp6QUFnVUxHYjRORzRBQXA3ZFhsczVGaFA3X2pxY3BqNHVaajFTbU1EdWdkaWhzWUVzNExoNjBVMWZUWkl4YmZNSmZfUHhPbTUteDFWT0RXY2wweTZESmhMVjNvVEtRN1VRd0I0cm84ckpVVlM?oc=5"
-  },
-  {
-   "id": "f176b758b3d43aa7",
-   "title": "O’Brien Fine Foods recalls ham products because of possible contamination with Listeria monocytogenes",
-   "summary": "",
-   "source": "UK Food Standards Agency alerts",
-   "signal": "recall",
-   "hazard": "Listeria",
-   "severity": "high",
-   "country": "United Kingdom",
-   "region": "UK & Ireland",
-   "date": "2026-07-01",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-32-2026"
-  },
-  {
-   "id": "cb074d8da2872522",
-   "title": "Fi Europe 2026",
-   "summary": "",
-   "source": "Food Ingredients First",
-   "signal": "trade_press",
-   "hazard": "Other",
-   "severity": "low",
-   "country": "Global",
-   "region": "Global",
-   "date": "2026-07-01",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FcWhOYWR1RjMzRVFkdWhMWlhLeEdyd21YLXBEYlpxX2drdXVXMnpHdjZPaEZUXzYxVE5RTDAyNU9SNGdVS2N6d25ZWTBJT0c5ZVowc3QzcHA5REVzS0pmZ01kcFdKWnloZVdyRnI0VEI?oc=5"
-  },
-  {
-   "id": "aaa25546c361829b",
-   "title": "SPAR UK recalls Clayton Park Kitchen Chicken & Mushroom sauce because of undeclared soya",
-   "summary": "",
-   "source": "UK Food Standards Agency alerts",
-   "signal": "allergen",
-   "hazard": "Allergen",
-   "severity": "medium",
-   "country": "United Kingdom",
-   "region": "UK & Ireland",
-   "date": "2026-06-30",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-34-2026"
-  },
-  {
-   "id": "663f6068813a8a58",
-   "title": "Morrisons recalls Morrisons Maple & Bacon Back of the Net because of undeclared milk",
-   "summary": "",
-   "source": "UK Food Standards Agency alerts",
-   "signal": "allergen",
-   "hazard": "Allergen",
-   "severity": "medium",
-   "country": "United Kingdom",
-   "region": "UK & Ireland",
-   "date": "2026-06-27",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-33-2026"
-  },
-  {
-   "id": "9386813fdda92d1e",
-   "title": "Icesupp recalls icesupp mango & passionfruit and icesupp mixed berries as a precaution because of a packaging defect",
-   "summary": "Icesupp recalls icesupp mango & passionfruit, & mixed berry",
-   "source": "UK Food Standards Agency alerts",
-   "signal": "recall",
-   "hazard": "Other",
-   "severity": "low",
-   "country": "United Kingdom",
-   "region": "UK & Ireland",
-   "date": "2026-06-26",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-31-2026"
-  },
-  {
-   "id": "f46e202729e1813b",
-   "title": "Ferrero UK recalls frozen Nutella Croissant because it may contain pieces of metal",
-   "summary": "",
-   "source": "UK Food Standards Agency alerts",
-   "signal": "recall",
-   "hazard": "Foreign body",
-   "severity": "medium",
-   "country": "United Kingdom",
-   "region": "UK & Ireland",
-   "date": "2026-06-25",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-30-2026"
-  },
-  {
-   "id": "311fa2636ae01657",
-   "title": "Morrisons recalls Morrisons Coronation Chicken Pasta because of undeclared milk",
-   "summary": "Morrisons recalls Morrisons Coronation Chicken Pasta",
-   "source": "UK Food Standards Agency alerts",
-   "signal": "allergen",
-   "hazard": "Allergen",
-   "severity": "medium",
-   "country": "United Kingdom",
-   "region": "UK & Ireland",
-   "date": "2026-06-24",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-32-2026"
-  },
-  {
-   "id": "e82d9834a1200bf4",
-   "title": "Update 1: Traditional Cheese Company recalls French Bries because of contamination with Listeria monocytogenes",
-   "summary": "Update 1: Traditional Cheese Company recalls French Bries",
-   "source": "UK Food Standards Agency alerts",
-   "signal": "recall",
-   "hazard": "Listeria",
-   "severity": "high",
-   "country": "United Kingdom",
-   "region": "UK & Ireland",
-   "date": "2026-06-24",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-28-2026-update-1",
-   "also_reported": 49
-  },
-  {
-   "id": "487ac6567f84e318",
-   "title": "Prepworld recalls fruit products because of possible contamination with Salmonella",
-   "summary": "",
-   "source": "UK Food Standards Agency alerts",
-   "signal": "recall",
-   "hazard": "Salmonella",
-   "severity": "high",
-   "country": "United Kingdom",
-   "region": "UK & Ireland",
-   "date": "2026-06-23",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-29-2026"
   }
  ],
  "directory": [
